@@ -1,0 +1,115 @@
+{
+  "status": "complete",
+  "started": "2026-12-17T11:43:20Z",
+  "inputs": {
+    "checkpoints": {
+      "O1_42": {
+        "sha": [
+          [
+            "3bca52b58d8e2289d06f95f1061ec409ddc40b78ba87f1b8748cb41ff997ffb4",
+            "142121aed2d616adadd9d2efb69e3e7137850ee7c3ec4e3de0de7609b6ba02e5"
+          ],
+          [
+            "cdd7cc7a9c7885f02d361639673deebfa2c7d4361af98963f58ce8beb7e8b616",
+            "3070e4107b129745f8d6e74f17140ed12c4739ed585f457b75df2e549fcfc2e0"
+          ]
+        ],
+        "frozen_tensors": 130
+      },
+      "O1_43": {
+        "sha": [
+          [
+            "cafd4849792dcb8f24ce921f0068cc76f40e5f240f26bc87ba2a0d5df2d70ebc",
+            "900189356cd881c08e8073d0cc9925be49a3b811217c8c4433fcd229804de232"
+          ],
+          [
+            "93844d9ebf0a318842c49ec6ec1ac3a0421c5b2bcb6f3f63833777175fb8c2a4",
+            "0a8cb8fd7e73991e0c1f048e8d2e0a47e08e672794bd00d221824ec1f19ee1ac"
+          ]
+        ],
+        "frozen_tensors": 130
+      },
+      "O1_44": {
+        "sha": [
+          [
+            "73a2091d66e1c1b532f8769aaa3ac8ba1ac87ad10479bcc2cef272f8db3d7f17",
+            "ae5a4223b2492696c08bd40e1ac7731da3f72a960f874b48d125eee6ab521a08"
+          ],
+          [
+            "35de0cd75b27dfff721ae889f15f54e79ff242c289d77412d6ad00551827c57c",
+            "08ad84f57777c144da37f3ae67a8e2fa593a1f56bb4f6a6ddf685f8eb3af7664"
+          ]
+        ],
+        "frozen_tensors": 130
+      },
+      "O2_42": {
+        "sha": [
+          [
+            "7fb66c7b3fd6e3a28d601afeb6389e0a1ac6a5742493d45f7bbf816f73f7c974",
+            "7d6a485723e8553076475f3fc16c371ebfc8bfb1e6f75d492a921adec6e73329"
+          ],
+          [
+            "29fd9e837b51e5521b85a3a1c2a3e9d151caab5ab876fb3d0122d60b3bffeac8",
+            "16b38fe8fd3138b04adba161179b48973f06c7c28cbb513d773460e9f70be986"
+          ]
+        ],
+        "frozen_tensors": 520
+      },
+      "O2_43": {
+        "sha": [
+          [
+            "9bd6ec981bdf8364f66170c326209d9b6d74a6b3716ea40ac9ce212d7302ce23",
+            "308701a331c94dd7fc6745971d824c63f07252192cfec8c642c57e6739b70d1b"
+          ],
+          [
+            "fba0f378cd9b2fed3f24183f1d69ff489efc440b3619b5762442441f1fd6ea26",
+            "2a6aac36afe682e0a5f2a4aa98bab3f1695fc2db7c3f6176babf587d13d42619"
+          ]
+        ],
+        "frozen_tensors": 520
+      },
+      "O2_44": {
+        "sha": [
+          [
+            "b9f460613164f1d026af161e1bce79cac58d3a37fdad2176a8d9f2052a723dc2",
+            "e811207f82900d9dfc9eced2c0bf3f326446b42989504dd99de4190faf49fe2e"
+          ],
+          [
+            "498afab08c1f59302619f30bc1d691bb78fb5e708e3b30b3149878082a469013",
+            "06106353183bae776ae0086ccb51994934dc4d381912d4a0c0cc4eb849322dfe"
+          ]
+        ],
+        "frozen_tensors": 520
+      }
+    },
+    "splits": "787a990a952d71162a8894e05a3469b6e33e8879f2e47267140253cacf9a34f2",
+    "code": {
+      "pilot.py": "2a5bbc15d20042e70d87517d730c66cbaf1592b836ba39abcefc2b5c607e75ce",
+      "projection.py": "62e81f8f1e0eae0e39a0149743138108d3a6cbcf5a027d72ad3316a50669e40b",
+      "splits.py": "a1c6b0c9a884a6dac252a3b52dfe4db0b691d46a91031b89c971b4821d6ed292",
+      "summarize.py": "73106809c3a187864529668f415a57c69a1b38757fedbaa1a41d6d69640901d7"
+    }
+  },
+  "device": "NVIDIA GeForce RTX 4090",
+  "action": "preflight",
+  "per_task": 16,
+  "orders": {
+    "O1": {
+      "conditions": 41,
+      "seconds": 14.100991669110954,
+      "off_max_error": 0.0,
+      "matched_rms_max_relative_error": 6.019359011233405e-08,
+      "restored": true,
+      "peak_allocated_gib": 4.954785346984863
+    },
+    "O2": {
+      "conditions": 41,
+      "seconds": 17.00970500893891,
+      "off_max_error": 0.0,
+      "matched_rms_max_relative_error": 6.564018439902952e-08,
+      "restored": true,
+      "peak_allocated_gib": 5.110058784484863
+    }
+  },
+  "finished": "2026-12-17T11:43:52Z"
+}

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" role="img">
+<title>V projection on seed 42. Only full-dose intervention crosses the accuracy threshold. The NLL gap then reverses.</title>
+<rect width="1120" height="460" rx="14" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#162b3f">
+<text x="36" y="43" font-size="25" font-weight="700" text-anchor="start" fill="#162b3f">V projection   /   MNLI development set</text>
+<text x="36" y="70" font-size="16" font-weight="400" text-anchor="start" fill="#496276">QQP adapter only, 16 layers  ·  1,000 examples per task  ·  seed 42</text>
+<line x1="900" x2="930" y1="42" y2="42" stroke="#006f6e" stroke-width="3" stroke-dasharray="none"/>
+<text x="939" y="48" font-size="17" font-weight="700" text-anchor="start" fill="#006f6e">O1</text>
+<line x1="1000" x2="1030" y1="42" y2="42" stroke="#984017" stroke-width="3" stroke-dasharray="6,3"/>
+<text x="1039" y="48" font-size="17" font-weight="700" text-anchor="start" fill="#984017">O2</text>
+<text x="52" y="116" font-size="20" font-weight="700" text-anchor="start" fill="#162b3f">A   Accuracy gain over full</text>
+<text x="52" y="144" font-size="15" font-weight="400" text-anchor="start" fill="#496276">Percentage points  ·  target ≥ 1</text>
+<rect x="84" width="426" y="184" height="71.25" fill="#e1f1ea"/>
+<line x1="84" x2="510" y1="374.0" y2="374.0" stroke="#d1dbe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="74" y="379.0" font-size="14" font-weight="400" text-anchor="end" fill="#162b3f">0</text>
+<line x1="84" x2="510" y1="314.625" y2="314.625" stroke="#d1dbe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="74" y="319.625" font-size="14" font-weight="400" text-anchor="end" fill="#162b3f">0.5</text>
+<line x1="84" x2="510" y1="255.25" y2="255.25" stroke="#5e796b" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="74" y="260.25" font-size="14" font-weight="400" text-anchor="end" fill="#162b3f">1</text>
+<line x1="84" x2="510" y1="195.875" y2="195.875" stroke="#d1dbe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="74" y="200.875" font-size="14" font-weight="400" text-anchor="end" fill="#162b3f">1.5</text>
+<text x="102" y="401" font-size="15" font-weight="400" text-anchor="middle" fill="#162b3f">25%</text>
+<text x="232" y="401" font-size="15" font-weight="400" text-anchor="middle" fill="#162b3f">50%</text>
+<text x="362" y="401" font-size="15" font-weight="400" text-anchor="middle" fill="#162b3f">75%</text>
+<text x="492" y="401" font-size="15" font-weight="400" text-anchor="middle" fill="#162b3f">100%</text>
+<line x1="102" x2="232" y1="338.375" y2="290.875" stroke="#006f6e" stroke-width="3" stroke-dasharray="none"/>
+<line x1="232" x2="362" y1="290.875" y2="267.125" stroke="#006f6e" stroke-width="3" stroke-dasharray="none"/>
+<line x1="362" x2="492" y1="267.125" y2="219.625" stroke="#006f6e" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="102" cy="338.375" r="5.5" fill="#006f6e"/>
+<circle cx="232" cy="290.875" r="5.5" fill="#006f6e"/>
+<circle cx="362" cy="267.125" r="5.5" fill="#006f6e"/>
+<circle cx="492" cy="219.625" r="5.5" fill="#006f6e"/>
+<line x1="102" x2="232" y1="350.25" y2="279.0" stroke="#984017" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="232" x2="362" y1="279.0" y2="279.0" stroke="#984017" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="362" x2="492" y1="279.0" y2="195.875" stroke="#984017" stroke-width="3" stroke-dasharray="7,4"/>
+<rect x="98" y="346.25" width="8" height="8" stroke="#984017" stroke-width="2" fill="#fff"/>
+<rect x="228" y="275.0" width="8" height="8" stroke="#984017" stroke-width="2" fill="#fff"/>
+<rect x="358" y="275.0" width="8" height="8" stroke="#984017" stroke-width="2" fill="#fff"/>
+<rect x="488" y="191.875" width="8" height="8" stroke="#984017" stroke-width="2" fill="#fff"/>
+<text x="297" y="435" font-size="15" font-weight="400" text-anchor="middle" fill="#496276">Intervention strength</text>
+<text x="600" y="116" font-size="20" font-weight="700" text-anchor="start" fill="#162b3f">B   NLL gap to matched random</text>
+<text x="600" y="144" font-size="15" font-weight="400" text-anchor="start" fill="#496276">Random mean − old direction  ·  × 10⁻³ nats  ·  target > 0</text>
+<rect x="632" width="426" y="184" height="95.0" fill="#e1f1ea"/>
+<line x1="632" x2="1058" y1="374.0" y2="374.0" stroke="#d1dbe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="622" y="379.0" font-size="14" font-weight="400" text-anchor="end" fill="#162b3f">-0.8</text>
+<line x1="632" x2="1058" y1="326.5" y2="326.5" stroke="#d1dbe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="622" y="331.5" font-size="14" font-weight="400" text-anchor="end" fill="#162b3f">-0.4</text>
+<line x1="632" x2="1058" y1="279.0" y2="279.0" stroke="#5e796b" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="622" y="284.0" font-size="14" font-weight="400" text-anchor="end" fill="#162b3f">0</text>
+<line x1="632" x2="1058" y1="231.5" y2="231.5" stroke="#d1dbe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="622" y="236.5" font-size="14" font-weight="400" text-anchor="end" fill="#162b3f">0.4</text>
+<line x1="632" x2="1058" y1="184.0" y2="184.0" stroke="#d1dbe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="622" y="189.0" font-size="14" font-weight="400" text-anchor="end" fill="#162b3f">0.8</text>
+<text x="650" y="401" font-size="15" font-weight="400" text-anchor="middle" fill="#162b3f">25%</text>
+<text x="780" y="401" font-size="15" font-weight="400" text-anchor="middle" fill="#162b3f">50%</text>
+<text x="910" y="401" font-size="15" font-weight="400" text-anchor="middle" fill="#162b3f">75%</text>
+<text x="1040" y="401" font-size="15" font-weight="400" text-anchor="middle" fill="#162b3f">100%</text>
+<line x1="650" x2="780" y1="253.144550625" y2="229.0756475" stroke="#006f6e" stroke-width="3" stroke-dasharray="none"/>
+<line x1="780" x2="910" y1="229.0756475" y2="205.62249875" stroke="#006f6e" stroke-width="3" stroke-dasharray="none"/>
+<line x1="910" x2="1040" y1="205.62249875" y2="342.652505625" stroke="#006f6e" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="650" cy="253.144550625" r="5.5" fill="#006f6e"/>
+<circle cx="780" cy="229.0756475" r="5.5" fill="#006f6e"/>
+<circle cx="910" cy="205.62249875" r="5.5" fill="#006f6e"/>
+<circle cx="1040" cy="342.652505625" r="5.5" fill="#006f6e"/>
+<line x1="650" x2="780" y1="255.74806125" y2="237.00820687499998" stroke="#984017" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="780" x2="910" y1="237.00820687499998" y2="221.226901875" stroke="#984017" stroke-width="3" stroke-dasharray="7,4"/>
+<line x1="910" x2="1040" y1="221.226901875" y2="338.739788125" stroke="#984017" stroke-width="3" stroke-dasharray="7,4"/>
+<rect x="646" y="251.74806125" width="8" height="8" stroke="#984017" stroke-width="2" fill="#fff"/>
+<rect x="776" y="233.00820687499998" width="8" height="8" stroke="#984017" stroke-width="2" fill="#fff"/>
+<rect x="906" y="217.226901875" width="8" height="8" stroke="#984017" stroke-width="2" fill="#fff"/>
+<rect x="1036" y="334.739788125" width="8" height="8" stroke="#984017" stroke-width="2" fill="#fff"/>
+<text x="845" y="435" font-size="15" font-weight="400" text-anchor="middle" fill="#496276">Intervention strength</text>
+</g></svg>

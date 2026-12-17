@@ -1,0 +1,28 @@
+{
+  "files_new": 16,
+  "files_reference": 21,
+  "new_evaluations": 12,
+  "reference_evaluations": 6,
+  "original_final_check": "failed",
+  "recovery": "hashes and logits independently verified",
+  "unique_questions": 1000,
+  "new_predictions": 12000,
+  "all_predictions": 18000,
+  "bootstrap_draws": 10000,
+  "original_flags": [
+    [
+      42,
+      10
+    ]
+  ],
+  "joint_declines": {
+    "0": [
+      42
+    ],
+    "10": [
+      42
+    ]
+  },
+  "prioritize_milder_scaling": false,
+  "status": "complete"
+}

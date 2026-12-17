@@ -1,0 +1,56 @@
+[
+  {
+    "utc": "2026-12-15T16:25:25Z",
+    "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke_fused_sdpa_diagnostic/full/full_finetune/full_after_fever/model.pt",
+    "bytes": 2471806203,
+    "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+  },
+  {
+    "utc": "2026-12-15T16:25:25Z",
+    "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke_fused_sdpa_diagnostic/single/single_lora/single_lora_after_fever/model.pt",
+    "bytes": 2499656187,
+    "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+  },
+  {
+    "utc": "2026-12-15T16:25:25Z",
+    "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke_math_bf16_diagnostic/full/full_finetune/full_after_fever/model.pt",
+    "bytes": 2471806203,
+    "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+  },
+  {
+    "utc": "2026-12-15T16:25:25Z",
+    "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke_math_bf16_diagnostic/single/single_lora/single_lora_after_fever/model.pt",
+    "bytes": 2499656187,
+    "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+  },
+  {
+    "utc": "2026-12-15T16:25:25Z",
+    "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke_math_bf16_diagnostic/stacked_no_orth/stacked_lora/stacked_lora_after_fever/model.pt",
+    "bytes": 2638842555,
+    "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+  },
+  {
+    "utc": "2026-12-15T16:25:25Z",
+    "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/batch8_preflight_checkpoints/single/model.pt",
+    "bytes": 27959289,
+    "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+  },
+  {
+    "utc": "2026-12-15T16:25:25Z",
+    "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/batch8_preflight_checkpoints/stacked_no_orth/model.pt",
+    "bytes": 167119865,
+    "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+  },
+  {
+    "utc": "2026-12-15T16:25:25Z",
+    "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/batch8_preflight_checkpoints/stacked_orth/model.pt",
+    "bytes": 167119865,
+    "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+  },
+  {
+    "utc": "2026-12-15T16:25:25Z",
+    "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke/full/full_finetune/full_after_fever/model.pt",
+    "bytes": 2471806203,
+    "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+  }
+]

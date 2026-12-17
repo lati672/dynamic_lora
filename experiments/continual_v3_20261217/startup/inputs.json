@@ -1,0 +1,50 @@
+{
+  "fingerprint": {
+    "cache": "c3095b8bd1a176118481a302fcefb83046e2b640ca26d87583f0e594ca1dd591",
+    "base": {
+      "model.safetensors": "64e432ad9f9b7c41b7900c0f7f90f72bfb570e227aee06ba2f2c4ac3626b5329"
+    },
+    "config": "39a2d62e1cdacfaa763dafc4db1b9c162deae6abefbefa9611de6c995b7d277e",
+    "code": {
+      "score.py": "b246050549b52a8597eb926525933a507ae9295f9390e66b1a7cbbee380e9126",
+      "eval_all_dolma.py": "895a93fae3313ad8c632c6680fb10ca6179c19bf7ae004c2fee2137d7cf15905",
+      "modeling.py": "3a636c944f12e349f122b3d2e291a7745790aa61ba6e811c2231cb9880c2ee2b"
+    },
+    "D_code": {
+      "common.py": "31000166beae6404fc2f1c9f656046b83032dcbe158ede5648044b9e59d2a3e1",
+      "diagnose.py": "e52438f185a5d81a1d4be5d047e44414c2b655bb3d0ab65ef814fc5fa237ee63",
+      "geometry.py": "727ed9355899f7cbe84f709e62a95a7c4d5dd1ee788cc32bcb0618a35b385ca7",
+      "overnight.py": "a26d541821dfdd9de81dc5ece49333c5553f4cdcc0710caf95157a368714aa34",
+      "report.py": "4db7b776bc3c3af817f56f816029e305bf3876cf8544e236ff35ff17b519e3e1",
+      "test_geometry.py": "8bd6e56b9e7955d24a3d0d3333c9a61ada390e400fe4511a62ce2d427fd27250"
+    }
+  },
+  "data": "ec8f2c32e77261e009527ef8c2e166b1a158c0726de38b03fef73cb4d49a6c10",
+  "model": "af6a6dca516345fb14a83f1bea1694a5d0dc930d",
+  "orders": {
+    "O1": [
+      "mnli",
+      "qqp",
+      "sst2",
+      "siqa",
+      "winogrande",
+      "fever"
+    ],
+    "O2": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp",
+      "fever"
+    ]
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "protocol": "65ff6e3934ecc8408fd37759e8c9cdc9d59fd564ff1ca5d71bc0269cb65ce90f"
+}

@@ -1,0 +1,15 @@
+order,intervention,changed,returned_to_pre,reversed,reversed_to_pre
+O1,all_v_off,32,30,12,11
+O1,P1_pair,28,26,10,9
+O1,P1_uniform,26,24,11,10
+O1,P2_pair,22,19,9,9
+O1,P2_uniform,23,21,10,9
+O1,P3_pair,21,18,7,7
+O1,P3_uniform,21,19,9,8
+O1,P4_pair,15,14,7,6
+O1,P4_uniform,21,19,9,8
+O1,P5_pair,14,13,7,6
+O1,P5_uniform,19,17,9,8
+O1,P6_pair,7,6,3,2
+O1,P6_uniform,16,14,8,7
+O2,all_v_off,35,32,8,8

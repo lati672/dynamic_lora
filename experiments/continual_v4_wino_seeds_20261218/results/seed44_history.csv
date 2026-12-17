@@ -1,0 +1,5 @@
+seed,order,after,original_n,second_choices,correct,D_core_path,D_field,sha256
+44,O2,winogrande,1000,273,543,2_winogrande_to_sst2/core.npz,old_before,7393ebba84884a8f1d1d179a43b1454f56334eae58c598607e8dcf8345e0c0ee
+44,O2,sst2,1000,565,525,2_winogrande_to_sst2/core.npz,old_full,7393ebba84884a8f1d1d179a43b1454f56334eae58c598607e8dcf8345e0c0ee
+44,O2,siqa,1000,999,491,3_winogrande_to_siqa/core.npz,old_full,28c0115c6ebd46adf951137a9a830881a7f4bf74c464d86409610e626aab5845
+44,O2,qqp,1000,999,491,4_winogrande_to_qqp/core.npz,old_full,e77ebea85793e5157b0698eb7fe74b3ea4efb8e25c0fe5b3ca04400490e8f6ae

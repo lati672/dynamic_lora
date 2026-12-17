@@ -1,0 +1,20 @@
+{
+  "verified_files": 101,
+  "conditions": 82,
+  "predictions_including_repetitions": 164000,
+  "calibration_positions": 64,
+  "candidates": 16,
+  "selection": null,
+  "transfer": null,
+  "passes": false,
+  "O1": {
+    "median_v100_calibration_rms_ratio": 0.10486909374594688,
+    "accuracy_eligible": 1,
+    "passed": 0
+  },
+  "O2": {
+    "median_v100_calibration_rms_ratio": 0.10776813328266144,
+    "accuracy_eligible": 1,
+    "passed": 0
+  }
+}

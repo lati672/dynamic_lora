@@ -1,0 +1,7 @@
+order,pair,layers,mnli_pp,qqp_pp,uniform_mnli_pp,uniform_qqp_pp,over_uniform_mnli_pp,over_uniform_qqp_pp,mnli_short_count,qqp_excess_count,accuracy_pass,beats_control,pass_order
+O1,1,0-3 + 4-7,0.5,-1.1,0.1,-1.1,0.4,0.0,5,6,False,True,False
+O1,2,0-3 + 8-11,0.0,-0.3,0.1,-0.6,-0.1,0.3,10,0,False,False,False
+O1,3,0-3 + 12-15,0.3,-0.8,0.1,-0.6,0.2,-0.2,7,3,False,False,False
+O1,4,4-7 + 8-11,-0.1,-1.0,0.1,-0.5,-0.2,-0.5,11,5,False,False,False
+O1,5,4-7 + 12-15,-0.2,-0.8,-0.1,-0.5,-0.1,-0.3,12,3,False,False,False
+O1,6,8-11 + 12-15,0.1,-0.1,-0.2,-0.3,0.3,0.2,9,0,False,True,False

@@ -1,0 +1,20 @@
+{
+  "finished_sydney": "2026-12-16T03:16:55+11:00",
+  "supervisor_exit": "2026-12-15 16:16:55,292 INFO exited: continual_seed42 (exit status 0; expected)",
+  "errors": [],
+  "warnings": [
+    "/workspace/dynamic_lora/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning."
+  ],
+  "started_sydney": "2026-12-15T22:59:45+11:00",
+  "queue_wall_seconds": 15430.0,
+  "all_checkpoint_reload_checks_passed": true,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "training_encoder_dtype": "bfloat16",
+  "classification_head_dtype": "float32",
+  "evaluation_dtype": "float32",
+  "seed": 42,
+  "attention_backend": "math SDPA; TF32 off",
+  "disposable_weight_cleanup": []
+}

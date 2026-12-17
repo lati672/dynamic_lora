@@ -1,0 +1,50 @@
+[
+  {
+    "task": "mnli",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed43/single192/single_lora/single_lora_after_mnli",
+    "bytes": 166897035,
+    "seconds_including_reload": 1.6964482640032656,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 5.7220458984375e-06
+  },
+  {
+    "task": "qqp",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed43/single192/single_lora/single_lora_after_qqp",
+    "bytes": 166897034,
+    "seconds_including_reload": 1.6290809769998305,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 6.9141387939453125e-06
+  },
+  {
+    "task": "sst2",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed43/single192/single_lora/single_lora_after_sst2",
+    "bytes": 166897035,
+    "seconds_including_reload": 1.7065402120351791,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.2725591659545898e-05
+  },
+  {
+    "task": "siqa",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed43/single192/single_lora/single_lora_after_siqa",
+    "bytes": 166897035,
+    "seconds_including_reload": 1.6730112410150468,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 9.566545486450195e-06
+  },
+  {
+    "task": "winogrande",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed43/single192/single_lora/single_lora_after_winogrande",
+    "bytes": 166897041,
+    "seconds_including_reload": 1.7684015249833465,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 7.033348083496094e-06
+  },
+  {
+    "task": "fever",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed43/single192/single_lora/single_lora_after_fever",
+    "bytes": 166897036,
+    "seconds_including_reload": 1.83958954596892,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 5.9604644775390625e-06
+  }
+]

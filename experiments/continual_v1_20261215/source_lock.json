@@ -1,0 +1,13 @@
+{
+  "model": {
+    "repo": "Kt672/Dolma_pretain",
+    "revision": "af6a6dca516345fb14a83f1bea1694a5d0dc930d",
+    "local_path": "/workspace/.hf_home/hub/models--Kt672--Dolma_pretain/snapshots/af6a6dca516345fb14a83f1bea1694a5d0dc930d"
+  },
+  "datasets": {
+    "nyu-mll/glue": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+    "allenai/social_i_qa": "537a2ec8ec565adc0b70b70752893e59e024df26",
+    "allenai/winogrande": "546d5aa0e42fc0fa9ad2c13260322ec969e083ee",
+    "fever/fever": "5f577157472532aa1d9924d2df63aac44f70cf2b"
+  }
+}

@@ -1,0 +1,4 @@
+keep_pct,mean_accuracy_pp,mean_nll,consistency_pp,first_choice_pp,swap_minus_orig_pp,original_pp,swapped_pp,both_right,both_wrong,first_both,second_both
+100,49.7,0.700653434,31.8,53.2,-9.2,54.3,45.1,156,162,373,309
+0,49.45,0.70138328,29.5,55.25,-8.7,53.8,45.1,142,153,405,300
+10,49.4,0.701339649,28.8,55.2,-8.4,53.6,45.2,138,150,408,304

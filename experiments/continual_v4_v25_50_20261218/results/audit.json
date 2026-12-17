@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "new_evals": 16,
+  "reused_evals": 44,
+  "new_files": 19,
+  "total_predictions": 60000,
+  "bootstrap_draws": 10000,
+  "peak_gib": 5.2862629890441895,
+  "max_error": 0.0,
+  "50_43-44": {
+    "mnli_hit": 2,
+    "qqp_ok": 2,
+    "both": 1
+  },
+  "50_42-44": {
+    "mnli_hit": 2,
+    "qqp_ok": 4,
+    "both": 1
+  },
+  "25_43-44": {
+    "mnli_hit": 2,
+    "qqp_ok": 1,
+    "both": 1
+  },
+  "25_42-44": {
+    "mnli_hit": 4,
+    "qqp_ok": 3,
+    "both": 3
+  },
+  "10_43-44": {
+    "mnli_hit": 2,
+    "qqp_ok": 1,
+    "both": 1
+  },
+  "10_42-44": {
+    "mnli_hit": 4,
+    "qqp_ok": 3,
+    "both": 3
+  },
+  "0_43-44": {
+    "mnli_hit": 2,
+    "qqp_ok": 1,
+    "both": 1
+  },
+  "0_42-44": {
+    "mnli_hit": 4,
+    "qqp_ok": 3,
+    "both": 3
+  }
+}

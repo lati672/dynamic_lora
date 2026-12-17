@@ -1,0 +1,50 @@
+[
+  {
+    "task": "mnli",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed42/single192/single_lora/single_lora_after_mnli",
+    "bytes": 166897035,
+    "seconds_including_reload": 1.6960561780142598,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 5.9604644775390625e-06
+  },
+  {
+    "task": "qqp",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed42/single192/single_lora/single_lora_after_qqp",
+    "bytes": 166897034,
+    "seconds_including_reload": 1.6272919650073163,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 7.361173629760742e-06
+  },
+  {
+    "task": "sst2",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed42/single192/single_lora/single_lora_after_sst2",
+    "bytes": 166897035,
+    "seconds_including_reload": 1.6720456730108708,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.0669231414794922e-05
+  },
+  {
+    "task": "siqa",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed42/single192/single_lora/single_lora_after_siqa",
+    "bytes": 166897035,
+    "seconds_including_reload": 1.6722387589979917,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 5.7220458984375e-06
+  },
+  {
+    "task": "winogrande",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed42/single192/single_lora/single_lora_after_winogrande",
+    "bytes": 166897041,
+    "seconds_including_reload": 1.6361180480453186,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.1980533599853516e-05
+  },
+  {
+    "task": "fever",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed42/single192/single_lora/single_lora_after_fever",
+    "bytes": 166897036,
+    "seconds_including_reload": 1.6729455820168369,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.5735626220703125e-05
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "new_files": 28,
+  "new_predictions": 24000,
+  "prior_predictions": 12000,
+  "tasks": 2,
+  "questions_per_task": 1000,
+  "seed_orders_verified": 4,
+  "new_conditions": 12,
+  "prior_conditions": 6,
+  "bootstrap_draws": 10000,
+  "peak_gib": 5.2862629890441895,
+  "new_0": {
+    "mnli_target": 2,
+    "qqp_within_cost": 1,
+    "both_acc": 1,
+    "qqp_nll_up": 0
+  },
+  "new_10": {
+    "mnli_target": 2,
+    "qqp_within_cost": 1,
+    "both_acc": 1,
+    "qqp_nll_up": 0
+  }
+}

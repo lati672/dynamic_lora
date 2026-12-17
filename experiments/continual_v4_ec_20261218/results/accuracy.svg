@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 578" width="1080" height="578" role="img">
+<title>Accuracy changes by training seed and order relative to 100% retention</title>
+<rect width="1080" height="578" rx="12" fill="#fafbfc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172f44">
+<text x="32" y="41" text-anchor="start" font-size="27" fill="#172f44" font-weight="700">Accuracy change after reducing the QQP V update</text>
+<text x="32" y="75" text-anchor="start" font-size="17" fill="#496275" font-weight="400">Percentage points relative to the full model in each row</text>
+<circle cx="780" cy="68" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="794" y="74" text-anchor="start" font-size="15" fill="#172f44" font-weight="400">0% retained</text>
+<path d="M912,61 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="926" y="74" text-anchor="start" font-size="15" fill="#172f44" font-weight="400">10% retained</text>
+<text x="32" y="136" text-anchor="start" font-size="16" fill="#172f44" font-weight="700">Seed   Order</text>
+<text x="43" y="193" text-anchor="start" font-size="17" fill="#172f44" font-weight="700">42</text>
+<text x="100" y="193" text-anchor="start" font-size="17" fill="#172f44" font-weight="400">O1</text>
+<text x="43" y="244" text-anchor="start" font-size="17" fill="#172f44" font-weight="700">42</text>
+<text x="100" y="244" text-anchor="start" font-size="17" fill="#172f44" font-weight="400">O2</text>
+<line x1="32" y1="265" x2="1050" y2="265" stroke="#b8c7cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="43" y="295" text-anchor="start" font-size="17" fill="#172f44" font-weight="700">43</text>
+<text x="100" y="295" text-anchor="start" font-size="17" fill="#172f44" font-weight="400">O1</text>
+<text x="43" y="346" text-anchor="start" font-size="17" fill="#172f44" font-weight="700">43</text>
+<text x="100" y="346" text-anchor="start" font-size="17" fill="#172f44" font-weight="400">O2</text>
+<line x1="32" y1="367" x2="1050" y2="367" stroke="#b8c7cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="43" y="397" text-anchor="start" font-size="17" fill="#172f44" font-weight="700">44</text>
+<text x="100" y="397" text-anchor="start" font-size="17" fill="#172f44" font-weight="400">O1</text>
+<text x="43" y="448" text-anchor="start" font-size="17" fill="#172f44" font-weight="700">44</text>
+<text x="100" y="448" text-anchor="start" font-size="17" fill="#172f44" font-weight="400">O2</text>
+<text x="168" y="134" text-anchor="start" font-size="21" fill="#172f44" font-weight="700">MNLI</text>
+<text x="563" y="134" text-anchor="end" font-size="16" fill="#365f56" font-weight="400">Target  +1.0 pp</text>
+<rect x="464.25" y="156" width="98.75" height="315" fill="#dbeee6" opacity="0.75"/>
+<line x1="168.0" y1="156" x2="168.0" y2="471" stroke="#d3dfe3" stroke-width="1" stroke-dasharray="none"/>
+<text x="168.0" y="496" text-anchor="middle" font-size="15" fill="#41586c" font-weight="400">-2</text>
+<line x1="266.75" y1="156" x2="266.75" y2="471" stroke="#d3dfe3" stroke-width="1" stroke-dasharray="none"/>
+<text x="266.75" y="496" text-anchor="middle" font-size="15" fill="#41586c" font-weight="400">-1</text>
+<line x1="365.5" y1="156" x2="365.5" y2="471" stroke="#7c94a3" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="365.5" y="496" text-anchor="middle" font-size="15" fill="#41586c" font-weight="400">0</text>
+<line x1="464.25" y1="156" x2="464.25" y2="471" stroke="#d3dfe3" stroke-width="1" stroke-dasharray="none"/>
+<text x="464.25" y="496" text-anchor="middle" font-size="15" fill="#41586c" font-weight="400">+1</text>
+<line x1="563.0" y1="156" x2="563.0" y2="471" stroke="#d3dfe3" stroke-width="1" stroke-dasharray="none"/>
+<text x="563.0" y="496" text-anchor="middle" font-size="15" fill="#41586c" font-weight="400">+2</text>
+<line x1="464.25" y1="156" x2="464.25" y2="471" stroke="#447f6e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="513.625" cy="179" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="524.625" y="184" text-anchor="start" font-size="14" fill="#124b48" font-weight="600">+1.5</text>
+<path d="M493.875,190 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="504.875" y="202" text-anchor="start" font-size="14" fill="#893907" font-weight="600">+1.3</text>
+<circle cx="503.75" cy="230" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="514.75" y="235" text-anchor="start" font-size="14" fill="#124b48" font-weight="600">+1.4</text>
+<path d="M523.5,241 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="534.5" y="253" text-anchor="start" font-size="14" fill="#893907" font-weight="600">+1.6</text>
+<circle cx="414.875" cy="281" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="425.875" y="286" text-anchor="start" font-size="14" fill="#124b48" font-weight="600">+0.5</text>
+<path d="M385.25,292 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="396.25" y="304" text-anchor="start" font-size="14" fill="#893907" font-weight="600">+0.2</text>
+<circle cx="533.375" cy="332" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="522.375" y="337" text-anchor="end" font-size="14" fill="#124b48" font-weight="600">+1.7</text>
+<path d="M543.25,343 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="532.25" y="355" text-anchor="end" font-size="14" fill="#893907" font-weight="600">+1.8</text>
+<circle cx="424.75" cy="383" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="435.75" y="388" text-anchor="start" font-size="14" fill="#124b48" font-weight="600">+0.6</text>
+<path d="M434.625,394 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="445.625" y="406" text-anchor="start" font-size="14" fill="#893907" font-weight="600">+0.7</text>
+<circle cx="543.25" cy="434" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="532.25" y="439" text-anchor="end" font-size="14" fill="#124b48" font-weight="600">+1.8</text>
+<path d="M513.625,445 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="524.625" y="457" text-anchor="start" font-size="14" fill="#893907" font-weight="600">+1.5</text>
+<text x="627" y="134" text-anchor="start" font-size="21" fill="#172f44" font-weight="700">QQP</text>
+<text x="1022" y="134" text-anchor="end" font-size="16" fill="#365f56" font-weight="400">Tolerance  −0.5 pp</text>
+<rect x="775.125" y="156" width="246.875" height="315" fill="#dbeee6" opacity="0.75"/>
+<line x1="627.0" y1="156" x2="627.0" y2="471" stroke="#d3dfe3" stroke-width="1" stroke-dasharray="none"/>
+<text x="627.0" y="496" text-anchor="middle" font-size="15" fill="#41586c" font-weight="400">-2</text>
+<line x1="725.75" y1="156" x2="725.75" y2="471" stroke="#d3dfe3" stroke-width="1" stroke-dasharray="none"/>
+<text x="725.75" y="496" text-anchor="middle" font-size="15" fill="#41586c" font-weight="400">-1</text>
+<line x1="824.5" y1="156" x2="824.5" y2="471" stroke="#7c94a3" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="824.5" y="496" text-anchor="middle" font-size="15" fill="#41586c" font-weight="400">0</text>
+<line x1="923.25" y1="156" x2="923.25" y2="471" stroke="#d3dfe3" stroke-width="1" stroke-dasharray="none"/>
+<text x="923.25" y="496" text-anchor="middle" font-size="15" fill="#41586c" font-weight="400">+1</text>
+<line x1="1022.0" y1="156" x2="1022.0" y2="471" stroke="#d3dfe3" stroke-width="1" stroke-dasharray="none"/>
+<text x="1022.0" y="496" text-anchor="middle" font-size="15" fill="#41586c" font-weight="400">+2</text>
+<line x1="775.125" y1="156" x2="775.125" y2="471" stroke="#447f6e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="864.0" cy="179" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="875.0" y="184" text-anchor="start" font-size="14" fill="#124b48" font-weight="600">+0.4</text>
+<path d="M864.0,190 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="875.0" y="202" text-anchor="start" font-size="14" fill="#893907" font-weight="600">+0.4</text>
+<circle cx="864.0" cy="230" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="875.0" y="235" text-anchor="start" font-size="14" fill="#124b48" font-weight="600">+0.4</text>
+<path d="M844.25,241 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="855.25" y="253" text-anchor="start" font-size="14" fill="#893907" font-weight="600">+0.2</text>
+<circle cx="715.875" cy="281" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="726.875" y="286" text-anchor="start" font-size="14" fill="#124b48" font-weight="600">-1.1</text>
+<path d="M735.625,292 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="746.625" y="304" text-anchor="start" font-size="14" fill="#893907" font-weight="600">-0.9</text>
+<circle cx="676.375" cy="332" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="687.375" y="337" text-anchor="start" font-size="14" fill="#124b48" font-weight="600">-1.5</text>
+<path d="M676.375,343 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="687.375" y="355" text-anchor="start" font-size="14" fill="#893907" font-weight="600">-1.5</text>
+<circle cx="676.375" cy="383" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="687.375" y="388" text-anchor="start" font-size="14" fill="#124b48" font-weight="600">-1.5</text>
+<path d="M696.125,394 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="707.125" y="406" text-anchor="start" font-size="14" fill="#893907" font-weight="600">-1.3</text>
+<circle cx="893.625" cy="434" r="6.5" fill="#10635b" stroke="white" stroke-width="1.4"/>
+<text x="904.625" y="439" text-anchor="start" font-size="14" fill="#124b48" font-weight="600">+0.7</text>
+<path d="M893.625,445 l7,7 -7,7 -7,-7 Z" fill="#ae4f13" stroke="white" stroke-width="1.4"/>
+<text x="904.625" y="457" text-anchor="start" font-size="14" fill="#893907" font-weight="600">+0.7</text>
+<line x1="32" y1="518" x2="1048" y2="518" stroke="#b8c7cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="32" y="550" text-anchor="start" font-size="16" fill="#476071" font-weight="400">Shading marks the prespecified range for each task. Seed 42 was exploratory. Seeds 43 and 44 are replications.</text>
+</g></svg>

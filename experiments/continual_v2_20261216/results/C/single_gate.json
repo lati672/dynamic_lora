@@ -1,0 +1,28 @@
+{
+  "code": "0227a370db6859257921fefcf31fca56162559dfc8807968eebf289969d4a78c",
+  "order": [
+    "mnli",
+    "winogrande",
+    "sst2",
+    "siqa",
+    "qqp",
+    "fever"
+  ],
+  "passed": true,
+  "disk": 0.15624264255166054,
+  "smoke": {
+    "seed": 42,
+    "branch": "single",
+    "accuracy": 40.625,
+    "acquisition": 40.625,
+    "forgetting": 0.0,
+    "best": 1.25,
+    "bwt": -0.0,
+    "wino_acq": 62.5,
+    "wino_final": 62.5,
+    "wino_drop1": 0.0,
+    "minutes": 0.2683184130000882,
+    "peak_gib": 3.763749599456787,
+    "checkpoint_gib": 0.15624264255166054
+  }
+}

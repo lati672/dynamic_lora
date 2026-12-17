@@ -1,0 +1,27 @@
+{
+  "jobs": 946,
+  "prefix": 43,
+  "resumed": 903,
+  "phases": {
+    "D1_first": 1,
+    "D2_regression": 1,
+    "D2_final": 9,
+    "D1_primary": 11,
+    "D1_all": 123,
+    "D1_shared": 180,
+    "D2_stages": 60,
+    "D1_direction": 24,
+    "D1_groups": 147,
+    "D1_layers": 144,
+    "D1_direction_all": 246
+  },
+  "paired_mode_rows": 3099,
+  "predictions_with_repetitions": 6115440,
+  "geometry_rows": 17280,
+  "off_events": 135,
+  "max_off_error": 0.0,
+  "peak_allocated_gib": 5.368590831756592,
+  "ppl": 70,
+  "tokens_per_score": 373754,
+  "seconds": 32547.88891579921
+}

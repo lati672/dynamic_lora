@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "new_files": 37,
+  "reference_files": 5,
+  "new_predictions": 32000,
+  "baseline_predictions": 4000,
+  "paired_bootstrap": 10000,
+  "peak_gib": 5.2862629890441895,
+  "restored_max_error": 0.0,
+  "max_relative_norm_error": 6.77365694547142e-08,
+  "passed_by_order": {
+    "O1": [],
+    "O2": []
+  },
+  "eligible_ed2": []
+}

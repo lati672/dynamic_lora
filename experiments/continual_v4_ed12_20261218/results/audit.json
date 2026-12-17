@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "seed": 43,
+  "order": "O1",
+  "files": 28,
+  "new_evaluations": 24,
+  "predictions": 24000,
+  "bootstrap_draws": 10000,
+  "checks": 26,
+  "restored_max_error": 0.0,
+  "peak_gib": 5.131248950958252,
+  "max_norm_gap": 2.7217464458790787e-08,
+  "eligible_for_o2": [],
+  "lost_recovered_by_any_pair": 15,
+  "special_recovered_by_any_pair": 6
+}

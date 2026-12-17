@@ -1,0 +1,366 @@
+[
+  {
+    "after_task": "mnli",
+    "eval_task": "mnli",
+    "examples": 1000,
+    "accuracy": 0.841,
+    "loss": 0.4567744515687227,
+    "dtype": "float32",
+    "seconds": 6.062742470006924,
+    "peak_allocated_gib": 5.196682453155518,
+    "peak_reserved_gib": 5.5546875,
+    "active_adapters": [
+      "mnli"
+    ]
+  },
+  {
+    "after_task": "winogrande",
+    "eval_task": "mnli",
+    "examples": 1000,
+    "accuracy": 0.835,
+    "loss": 0.46612719786167145,
+    "dtype": "float32",
+    "seconds": 6.540602209977806,
+    "peak_allocated_gib": 5.300213813781738,
+    "peak_reserved_gib": 5.708984375,
+    "active_adapters": [
+      "mnli",
+      "winogrande"
+    ]
+  },
+  {
+    "after_task": "winogrande",
+    "eval_task": "winogrande",
+    "examples": 1000,
+    "accuracy": 0.542,
+    "loss": 0.6887634902000427,
+    "dtype": "float32",
+    "seconds": 4.326290983997751,
+    "peak_allocated_gib": 5.300213813781738,
+    "peak_reserved_gib": 5.4296875,
+    "active_adapters": [
+      "mnli",
+      "winogrande"
+    ]
+  },
+  {
+    "after_task": "sst2",
+    "eval_task": "mnli",
+    "examples": 1000,
+    "accuracy": 0.826,
+    "loss": 0.5012951802760363,
+    "dtype": "float32",
+    "seconds": 6.756084122986067,
+    "peak_allocated_gib": 5.403745174407959,
+    "peak_reserved_gib": 5.83203125,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2"
+    ]
+  },
+  {
+    "after_task": "sst2",
+    "eval_task": "winogrande",
+    "examples": 1000,
+    "accuracy": 0.564,
+    "loss": 0.6878234553337097,
+    "dtype": "float32",
+    "seconds": 4.781926304043736,
+    "peak_allocated_gib": 5.403745174407959,
+    "peak_reserved_gib": 5.88671875,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2"
+    ]
+  },
+  {
+    "after_task": "sst2",
+    "eval_task": "sst2",
+    "examples": 872,
+    "accuracy": 0.9415137614678899,
+    "loss": 0.18179200089284553,
+    "dtype": "float32",
+    "seconds": 4.35697058896767,
+    "peak_allocated_gib": 5.403745174407959,
+    "peak_reserved_gib": 5.697265625,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2"
+    ]
+  },
+  {
+    "after_task": "siqa",
+    "eval_task": "mnli",
+    "examples": 1000,
+    "accuracy": 0.807,
+    "loss": 0.5515089149028063,
+    "dtype": "float32",
+    "seconds": 7.1821640149573795,
+    "peak_allocated_gib": 5.507284164428711,
+    "peak_reserved_gib": 5.962890625,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa"
+    ]
+  },
+  {
+    "after_task": "siqa",
+    "eval_task": "winogrande",
+    "examples": 1000,
+    "accuracy": 0.542,
+    "loss": 0.6883617777824402,
+    "dtype": "float32",
+    "seconds": 5.419045572984032,
+    "peak_allocated_gib": 5.507284164428711,
+    "peak_reserved_gib": 5.837890625,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa"
+    ]
+  },
+  {
+    "after_task": "siqa",
+    "eval_task": "sst2",
+    "examples": 872,
+    "accuracy": 0.926605504587156,
+    "loss": 0.2159920454670359,
+    "dtype": "float32",
+    "seconds": 4.798204320017248,
+    "peak_allocated_gib": 5.507284164428711,
+    "peak_reserved_gib": 5.86328125,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa"
+    ]
+  },
+  {
+    "after_task": "siqa",
+    "eval_task": "siqa",
+    "examples": 1000,
+    "accuracy": 0.654,
+    "loss": 0.9030826895236969,
+    "dtype": "float32",
+    "seconds": 6.199191040999722,
+    "peak_allocated_gib": 5.507284164428711,
+    "peak_reserved_gib": 5.84375,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa"
+    ]
+  },
+  {
+    "after_task": "qqp",
+    "eval_task": "mnli",
+    "examples": 1000,
+    "accuracy": 0.756,
+    "loss": 0.6620161848664283,
+    "dtype": "float32",
+    "seconds": 7.641933421022259,
+    "peak_allocated_gib": 5.610815525054932,
+    "peak_reserved_gib": 6.025390625,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp"
+    ]
+  },
+  {
+    "after_task": "qqp",
+    "eval_task": "winogrande",
+    "examples": 1000,
+    "accuracy": 0.543,
+    "loss": 0.6889916343688964,
+    "dtype": "float32",
+    "seconds": 6.0375369229586795,
+    "peak_allocated_gib": 5.610815525054932,
+    "peak_reserved_gib": 5.94921875,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp"
+    ]
+  },
+  {
+    "after_task": "qqp",
+    "eval_task": "sst2",
+    "examples": 872,
+    "accuracy": 0.9139908256880734,
+    "loss": 0.2459744335998089,
+    "dtype": "float32",
+    "seconds": 5.280426805024035,
+    "peak_allocated_gib": 5.610815525054932,
+    "peak_reserved_gib": 5.90625,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp"
+    ]
+  },
+  {
+    "after_task": "qqp",
+    "eval_task": "siqa",
+    "examples": 1000,
+    "accuracy": 0.662,
+    "loss": 0.8843743077516556,
+    "dtype": "float32",
+    "seconds": 6.553294653014746,
+    "peak_allocated_gib": 5.610815525054932,
+    "peak_reserved_gib": 6.064453125,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp"
+    ]
+  },
+  {
+    "after_task": "qqp",
+    "eval_task": "qqp",
+    "examples": 1000,
+    "accuracy": 0.86,
+    "loss": 0.4270432777293026,
+    "dtype": "float32",
+    "seconds": 6.511624795035459,
+    "peak_allocated_gib": 5.610815525054932,
+    "peak_reserved_gib": 6.00390625,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp"
+    ]
+  },
+  {
+    "after_task": "fever",
+    "eval_task": "mnli",
+    "examples": 1000,
+    "accuracy": 0.733,
+    "loss": 0.7069393538236618,
+    "dtype": "float32",
+    "seconds": 8.046287088014651,
+    "peak_allocated_gib": 5.714354515075684,
+    "peak_reserved_gib": 6.19140625,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp",
+      "fever"
+    ]
+  },
+  {
+    "after_task": "fever",
+    "eval_task": "winogrande",
+    "examples": 1000,
+    "accuracy": 0.525,
+    "loss": 0.702731614112854,
+    "dtype": "float32",
+    "seconds": 6.710020564030856,
+    "peak_allocated_gib": 5.714354515075684,
+    "peak_reserved_gib": 5.984375,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp",
+      "fever"
+    ]
+  },
+  {
+    "after_task": "fever",
+    "eval_task": "sst2",
+    "examples": 872,
+    "accuracy": 0.8818807339449541,
+    "loss": 0.328198873224335,
+    "dtype": "float32",
+    "seconds": 5.888138011971023,
+    "peak_allocated_gib": 5.714354515075684,
+    "peak_reserved_gib": 6.03125,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp",
+      "fever"
+    ]
+  },
+  {
+    "after_task": "fever",
+    "eval_task": "siqa",
+    "examples": 1000,
+    "accuracy": 0.615,
+    "loss": 0.924307529091835,
+    "dtype": "float32",
+    "seconds": 7.044589629978873,
+    "peak_allocated_gib": 5.714354515075684,
+    "peak_reserved_gib": 6.1328125,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp",
+      "fever"
+    ]
+  },
+  {
+    "after_task": "fever",
+    "eval_task": "qqp",
+    "examples": 1000,
+    "accuracy": 0.842,
+    "loss": 0.4396768743991852,
+    "dtype": "float32",
+    "seconds": 7.029364516958594,
+    "peak_allocated_gib": 5.714354515075684,
+    "peak_reserved_gib": 6.056640625,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp",
+      "fever"
+    ]
+  },
+  {
+    "after_task": "fever",
+    "eval_task": "fever",
+    "examples": 1000,
+    "accuracy": 0.688,
+    "loss": 0.8840770373940467,
+    "dtype": "float32",
+    "seconds": 6.946080767025705,
+    "peak_allocated_gib": 5.714354515075684,
+    "peak_reserved_gib": 6.06640625,
+    "active_adapters": [
+      "mnli",
+      "winogrande",
+      "sst2",
+      "siqa",
+      "qqp",
+      "fever"
+    ]
+  }
+]

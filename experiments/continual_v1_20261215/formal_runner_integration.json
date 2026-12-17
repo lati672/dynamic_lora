@@ -1,0 +1,26 @@
+{
+  "full": {
+    "passed": true,
+    "stages": 6,
+    "checkpoint_reload_checks": 6,
+    "max_reload_logit_difference": 3.814697265625e-06
+  },
+  "single": {
+    "passed": true,
+    "stages": 6,
+    "checkpoint_reload_checks": 6,
+    "max_reload_logit_difference": 3.6954879760742188e-06
+  },
+  "stacked_no_orth": {
+    "passed": true,
+    "stages": 6,
+    "checkpoint_reload_checks": 6,
+    "max_reload_logit_difference": 2.86102294921875e-06
+  },
+  "stacked_orth": {
+    "passed": true,
+    "stages": 6,
+    "checkpoint_reload_checks": 6,
+    "max_reload_logit_difference": 3.2186508178710938e-06
+  }
+}

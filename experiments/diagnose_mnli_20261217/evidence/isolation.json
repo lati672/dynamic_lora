@@ -1,0 +1,134 @@
+{
+  "key": [
+    "O1",
+    "stacked_no_orth",
+    43,
+    3,
+    "mnli"
+  ],
+  "checkpoint": "958693a0e64fd2a2db26640e28a13a2754fe169a070008f67bf6624ef291c569",
+  "ref": {
+    "after_task": "siqa",
+    "eval_task": "mnli",
+    "examples": 1000,
+    "accuracy": 0.794,
+    "loss": 0.5825019068717957,
+    "dtype": "float32",
+    "seconds": 7.206729179015383,
+    "peak_allocated_gib": 5.507284164428711,
+    "peak_reserved_gib": 5.837890625,
+    "active_adapters": [
+      "mnli",
+      "qqp",
+      "sst2",
+      "siqa"
+    ]
+  },
+  "index": 931,
+  "source_index": 5900,
+  "gap": 1.430511474609375e-06,
+  "second_margin": 0.007753193378448486,
+  "gold": 1,
+  "canonical": {
+    "max": 0.0,
+    "equal": true,
+    "flips": [],
+    "close": true,
+    "n": 1000,
+    "nll": 0.5825018852140481,
+    "delta_nll": 0.0,
+    "kl": 0.0,
+    "accuracy_pct": 79.5,
+    "delta_pp": 0.0,
+    "lost": 0,
+    "gained": 0,
+    "changed": 0,
+    "logits_at_tie": [
+      0.3483595550060272,
+      1.4096417427062988,
+      1.4096403121948242
+    ]
+  },
+  "next_frozen": 520,
+  "later_prefix": {
+    "max": 0.0,
+    "equal": true,
+    "flips": [],
+    "close": true,
+    "n": 1000,
+    "nll": 0.5825018852140481,
+    "delta_nll": 0.0,
+    "kl": 0.0,
+    "accuracy_pct": 79.5,
+    "delta_pp": 0.0,
+    "lost": 0,
+    "gained": 0,
+    "changed": 0,
+    "logits_at_tie": [
+      0.3483595550060272,
+      1.4096417427062988,
+      1.4096403121948242
+    ]
+  },
+  "serial_same_padding": {
+    "max": 3.591179847717285e-05,
+    "equal": false,
+    "flips": [
+      931
+    ],
+    "close": true,
+    "n": 1000,
+    "nll": 0.5825018893038866,
+    "delta_nll": 4.089838467891127e-09,
+    "kl": 3.913019355755588e-12,
+    "accuracy_pct": 79.4,
+    "delta_pp": -0.1,
+    "lost": 1,
+    "gained": 0,
+    "changed": 1,
+    "logits_at_tie": [
+      0.3483641445636749,
+      1.4096401929855347,
+      1.4096440076828003
+    ]
+  },
+  "controlled_flip_passed": true,
+  "event": {
+    "seconds": 102.82965147506911,
+    "checksum": "ac2cd7695c099095e29ca7764727595faf7ece4ac5cfbee30deabcb1b0c74181",
+    "off_max_error": 0.0,
+    "frozen": 390,
+    "modes": {
+      "full": [
+        79.5,
+        72.0
+      ],
+      "off": [
+        79.2,
+        36.7
+      ],
+      "remove_residual": [
+        79.2,
+        37.3
+      ],
+      "remove_inside": [
+        80.0,
+        71.9
+      ],
+      "scale": [
+        79.0,
+        39.8
+      ],
+      "random": [
+        79.2,
+        37.5
+      ],
+      "random_matched": [
+        79.3,
+        37.4
+      ]
+    },
+    "geometry_rows": 128,
+    "status": "diagnostic_only"
+  }
+}

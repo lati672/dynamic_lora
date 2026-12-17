@@ -1,0 +1,14 @@
+{
+  "status": "verified",
+  "new_evaluations": 2,
+  "new_files": 5,
+  "unique_questions": 1000,
+  "bootstrap_draws": 10000,
+  "order_difference": "O2 minus O1",
+  "forgetting_difference_pp": 0.8,
+  "delta_nll_difference": -0.017266325008647478,
+  "pp_lo": -1.3,
+  "pp_hi": 2.9,
+  "nll_lo": -0.05519169901071767,
+  "nll_hi": 0.020304153729171583
+}

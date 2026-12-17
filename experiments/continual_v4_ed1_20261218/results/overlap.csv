@@ -1,0 +1,5 @@
+order,task,all_off_corrected,all_off_harmed,corrected_also_by_any_block,corrected_only_with_all_vs_single,harmed_also_by_any_block,max_single_changed,min_single_changed,any_single_changed,all_off_changed,relative_logit_residual
+O1,mnli,17,12,8,9,10,20,2,26,32,0.14154201
+O1,qqp,9,20,8,1,14,24,0,29,29,0.216631009
+O2,mnli,25,8,19,6,3,22,4,35,35,0.136058375
+O2,qqp,4,19,2,2,12,15,1,21,23,0.151995266

@@ -201,8 +201,19 @@ class ContinualClassifier(nn.Module):
 
     def save_checkpoint(self, path: Path, metadata: dict) -> None:
         path.mkdir(parents=True, exist_ok=True)
-        torch.save(self.state_dict(), path / "model.pt")
+        state = self.state_dict()
+        if metadata.get("checkpoint_format") == "adapter_only_v1":
+            if metadata["method"] not in {"single_lora", "stacked_lora"}:
+                raise ValueError("Adapter-only checkpoints require a LoRA method")
+            state = {k: v for k, v in state.items() if self._adapter_checkpoint_key(k)}
+        temporary = path / "model.pt.tmp"
+        torch.save(state, temporary)
+        temporary.replace(path / "model.pt")
         (path / "metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
+
+    @staticmethod
+    def _adapter_checkpoint_key(key: str) -> bool:
+        return ".adapters." in key or key.startswith(("heads.", "task_gates."))
 
     @classmethod
     def load_checkpoint(cls, path: Path, map_location: str = "cpu") -> tuple["ContinualClassifier", dict]:
@@ -216,5 +227,13 @@ class ContinualClassifier(nn.Module):
                 model.configure_task_gate(task, adapters)
         state = torch.load(path / "model.pt", map_location=map_location, weights_only=True)
         state = {key: value for key, value in state.items() if not key.endswith(".active_weights")}
-        model.load_state_dict(state)
+        if metadata.get("checkpoint_format") == "adapter_only_v1":
+            if metadata["method"] not in {"single_lora", "stacked_lora"}:
+                raise ValueError("Invalid adapter-only checkpoint method")
+            expected = {k for k in model.state_dict() if model._adapter_checkpoint_key(k)}
+            if set(state) != expected:
+                raise ValueError("Adapter checkpoint is incomplete or has unexpected keys")
+            model.load_state_dict(state, strict=False)
+        else:
+            model.load_state_dict(state)
         return model, metadata

@@ -1,0 +1,117 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "data_seed": 42,
+  "data_manifest_sha256": "ec8f2c32e77261e009527ef8c2e166b1a158c0726de38b03fef73cb4d49a6c10",
+  "frozen_config_comparison_passed": true,
+  "aggregation_script_sha256": "993b98df96590d408126aa6a59a17b3d5f90b8cd04bc43bc8525d02bc63a7f23",
+  "checkpoint_reload_checks_passed": 72,
+  "stage_eval_cells": 252,
+  "errors": [],
+  "warnings": [
+    "/workspace/dynamic_lora/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning."
+  ],
+  "supervisor_exits": {
+    "continual_seed42": "2026-12-15 16:16:55,292 INFO exited: continual_seed42 (exit status 0; expected)",
+    "continual_seed43_44": "2026-12-16 01:17:00,370 INFO exited: continual_seed43_44 (exit status 0; expected)"
+  },
+  "seed_executions": {
+    "43": {
+      "seed": 43,
+      "exit_code": 0,
+      "started_utc": "2026-12-15T16:27:57Z",
+      "finished_utc": "2026-12-15T20:51:26Z",
+      "wall_seconds": 15809.056259585952
+    },
+    "44": {
+      "seed": 44,
+      "exit_code": 0,
+      "started_utc": "2026-12-15T20:51:26Z",
+      "finished_utc": "2026-12-16T01:17:00Z",
+      "wall_seconds": 15933.81438778498
+    }
+  },
+  "finished_sydney": "2026-12-16T12:17:00+11:00",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "sample_std_ddof": 1,
+  "sample_size": 3,
+  "paired_orth_minus_no_orth": {
+    "accuracy_percent_orth_minus_no_orth": {
+      "mean": 0.13496432212028728,
+      "sample_std": 0.2934694280914718
+    },
+    "forgetting_acquired_pp_orth_minus_no_orth": {
+      "mean": -0.004709480122322566,
+      "sample_std": 0.26784342523287435
+    },
+    "forgetting_best_pp_orth_minus_no_orth": {
+      "mean": -0.0886238532110073,
+      "sample_std": 0.3651439306078603
+    },
+    "bwt_pp_orth_minus_no_orth": {
+      "mean": 0.004709480122322566,
+      "sample_std": 0.26784342523287435
+    }
+  },
+  "disk_cleanup": [
+    {
+      "utc": "2026-12-15T16:25:25Z",
+      "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke_fused_sdpa_diagnostic/full/full_finetune/full_after_fever/model.pt",
+      "bytes": 2471806203,
+      "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+    },
+    {
+      "utc": "2026-12-15T16:25:25Z",
+      "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke_fused_sdpa_diagnostic/single/single_lora/single_lora_after_fever/model.pt",
+      "bytes": 2499656187,
+      "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+    },
+    {
+      "utc": "2026-12-15T16:25:25Z",
+      "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke_math_bf16_diagnostic/full/full_finetune/full_after_fever/model.pt",
+      "bytes": 2471806203,
+      "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+    },
+    {
+      "utc": "2026-12-15T16:25:25Z",
+      "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke_math_bf16_diagnostic/single/single_lora/single_lora_after_fever/model.pt",
+      "bytes": 2499656187,
+      "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+    },
+    {
+      "utc": "2026-12-15T16:25:25Z",
+      "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke_math_bf16_diagnostic/stacked_no_orth/stacked_lora/stacked_lora_after_fever/model.pt",
+      "bytes": 2638842555,
+      "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+    },
+    {
+      "utc": "2026-12-15T16:25:25Z",
+      "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/batch8_preflight_checkpoints/single/model.pt",
+      "bytes": 27959289,
+      "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+    },
+    {
+      "utc": "2026-12-15T16:25:25Z",
+      "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/batch8_preflight_checkpoints/stacked_no_orth/model.pt",
+      "bytes": 167119865,
+      "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+    },
+    {
+      "utc": "2026-12-15T16:25:25Z",
+      "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/batch8_preflight_checkpoints/stacked_orth/model.pt",
+      "bytes": 167119865,
+      "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+    },
+    {
+      "utc": "2026-12-15T16:25:25Z",
+      "path": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke/full/full_finetune/full_after_fever/model.pt",
+      "bytes": 2471806203,
+      "reason": "seed 43/44 preparation: reserve all formal checkpoints"
+    }
+  ]
+}

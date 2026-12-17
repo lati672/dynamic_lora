@@ -1,0 +1,52 @@
+{
+  "data": "ec8f2c32e77261e009527ef8c2e166b1a158c0726de38b03fef73cb4d49a6c10",
+  "lock": {
+    "model": {
+      "repo": "Kt672/Dolma_pretain",
+      "revision": "af6a6dca516345fb14a83f1bea1694a5d0dc930d",
+      "local_path": "/workspace/.hf_home/hub/models--Kt672--Dolma_pretain/snapshots/af6a6dca516345fb14a83f1bea1694a5d0dc930d"
+    },
+    "datasets": {
+      "nyu-mll/glue": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "allenai/social_i_qa": "537a2ec8ec565adc0b70b70752893e59e024df26",
+      "allenai/winogrande": "546d5aa0e42fc0fa9ad2c13260322ec969e083ee",
+      "fever/fever": "5f577157472532aa1d9924d2df63aac44f70cf2b"
+    }
+  },
+  "code": {
+    "queue_bc.py": "0227a370db6859257921fefcf31fca56162559dfc8807968eebf289969d4a78c",
+    "score.py": "b246050549b52a8597eb926525933a507ae9295f9390e66b1a7cbbee380e9126",
+    "formal.py": "af44fcdf7a0e2eb00bc53ab8d2c037066d3d583a2c82d4a734791a28004c8132",
+    "probe_cache.py": "9712b9c2da097eccc940c7c448f238b3de2b61cd51a4d7418f7ac0468d7092ff"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "order_B": [
+    "mnli",
+    "qqp",
+    "sst2",
+    "siqa",
+    "winogrande",
+    "fever"
+  ],
+  "order_C": [
+    "mnli",
+    "winogrande",
+    "sst2",
+    "siqa",
+    "qqp",
+    "fever"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "A": {
+    "count": 73,
+    "N": 373754,
+    "cache": "c3095b8bd1a176118481a302fcefb83046e2b640ca26d87583f0e594ca1dd591",
+    "csv": "4e3ca608e46304459cb9266fe508bdf236449f7c3a834274a92ec99704f56fcf"
+  }
+}

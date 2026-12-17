@@ -1,0 +1,50 @@
+[
+  {
+    "task": "mnli",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/single/single_lora/single_lora_after_mnli",
+    "bytes": 27960713,
+    "seconds_including_reload": 1.0515371410292573,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 8.27014446258545e-06
+  },
+  {
+    "task": "winogrande",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/single/single_lora/single_lora_after_winogrande",
+    "bytes": 27960719,
+    "seconds_including_reload": 1.0630842869868502,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 2.2798776626586914e-06
+  },
+  {
+    "task": "sst2",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/single/single_lora/single_lora_after_sst2",
+    "bytes": 27960713,
+    "seconds_including_reload": 0.975430880964268,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 9.059906005859375e-06
+  },
+  {
+    "task": "siqa",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/single/single_lora/single_lora_after_siqa",
+    "bytes": 27960713,
+    "seconds_including_reload": 1.0087249139905907,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 6.67572021484375e-06
+  },
+  {
+    "task": "qqp",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/single/single_lora/single_lora_after_qqp",
+    "bytes": 27960712,
+    "seconds_including_reload": 0.9752599589992315,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 9.775161743164062e-06
+  },
+  {
+    "task": "fever",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/single/single_lora/single_lora_after_fever",
+    "bytes": 27960714,
+    "seconds_including_reload": 0.9805104319821112,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 6.794929504394531e-06
+  }
+]

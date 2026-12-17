@@ -1,0 +1,29 @@
+{
+  "reference": [
+    84.1,
+    77.6
+  ],
+  "max_off_error": 0.0,
+  "frozen_keys": 130,
+  "examples": 1000,
+  "layers": 64,
+  "changes_64": {
+    "remove_residual": 5.162449836730957,
+    "remove_inside": 0.403735876083374,
+    "scale": 5.069521903991699,
+    "random": 5.149961948394775,
+    "random_matched": 5.140976428985596
+  },
+  "seconds": 11.79273311101133,
+  "peak_gib": 9.777864933013916,
+  "inputs": [
+    [
+      "3bca52b58d8e2289d06f95f1061ec409ddc40b78ba87f1b8748cb41ff997ffb4",
+      "142121aed2d616adadd9d2efb69e3e7137850ee7c3ec4e3de0de7609b6ba02e5"
+    ],
+    [
+      "cdd7cc7a9c7885f02d361639673deebfa2c7d4361af98963f58ce8beb7e8b616",
+      "3070e4107b129745f8d6e74f17140ed12c4739ed585f457b75df2e549fcfc2e0"
+    ]
+  ]
+}

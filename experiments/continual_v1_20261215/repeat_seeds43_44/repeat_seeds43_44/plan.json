@@ -1,0 +1,30 @@
+{
+  "seeds": [
+    43,
+    44
+  ],
+  "data_seed": 42,
+  "data_manifest_sha256": "ec8f2c32e77261e009527ef8c2e166b1a158c0726de38b03fef73cb4d49a6c10",
+  "expected_checkpoint_gib_per_seed": 15.443478554487228,
+  "reserved_free_gib": 8,
+  "branches": [
+    "full",
+    "single",
+    "stacked_no_orth",
+    "stacked_orth"
+  ],
+  "baseline_source_lock": {
+    "model": {
+      "repo": "Kt672/Dolma_pretain",
+      "revision": "af6a6dca516345fb14a83f1bea1694a5d0dc930d",
+      "local_path": "/workspace/.hf_home/hub/models--Kt672--Dolma_pretain/snapshots/af6a6dca516345fb14a83f1bea1694a5d0dc930d"
+    },
+    "datasets": {
+      "nyu-mll/glue": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "allenai/social_i_qa": "537a2ec8ec565adc0b70b70752893e59e024df26",
+      "allenai/winogrande": "546d5aa0e42fc0fa9ad2c13260322ec969e083ee",
+      "fever/fever": "5f577157472532aa1d9924d2df63aac44f70cf2b"
+    }
+  },
+  "started_utc": "2026-12-15T16:27:57Z"
+}

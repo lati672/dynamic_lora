@@ -1,0 +1,9 @@
+{
+  "last_summarized": "C",
+  "ddof": 1,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ]
+}

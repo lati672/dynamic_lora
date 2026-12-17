@@ -1,0 +1,10 @@
+{
+  "files_verified": 7,
+  "prior_verified": 4,
+  "pairs": 1000,
+  "predictions": 6000,
+  "length_changed": 0,
+  "truncated": 0,
+  "bootstrap_resamples": 10000,
+  "status": "complete"
+}

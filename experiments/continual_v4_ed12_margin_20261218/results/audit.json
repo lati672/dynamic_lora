@@ -1,0 +1,16 @@
+{
+  "seed": 43,
+  "mnli_dev": 1000,
+  "qqp_dev": 1000,
+  "checked_pair_or_control": 12,
+  "p1_transition_rows": 84,
+  "bootstrap_draws": 20000,
+  "rng_seed": 20261218,
+  "replay_passes": 0,
+  "splits_sha256": "787a990a952d71162a8894e05a3469b6e33e8879f2e47267140253cacf9a34f2",
+  "inputs": {
+    "continual_v4_ed11_20261218": "806acd7a17f1e40d1af0a938c9a01a9908ab845b587bfa256b6a1c2181a0bab1",
+    "continual_v4_ed12_20261218": "a3395bbbc3e56a566023001bdfcbeb8f638c3b419af7daf6c9e4a0f893e969df",
+    "continual_v4_ec_20261218": "b0fb2e6ca3d7431d53f5bd16ef7fe182ba04df5fcc81417cbb6c3a501363c1b6"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "branches": {
+    "full": {
+      "passed": true,
+      "batch_size": 8,
+      "valid_sequence_length": 256,
+      "warmup_steps": 2,
+      "measured_steps": 6,
+      "mean_step_seconds": 0.18146587865582356,
+      "examples_per_second": 44.08542288643235,
+      "tokens_per_second": 11285.868258926681,
+      "fp32_eval_step_seconds": 0.12842022004770115,
+      "trainable_parameters": 1235820547,
+      "train_allocated_gib": 11.509661674499512,
+      "train_reserved_gib": 12.40625,
+      "eval_allocated_gib": 9.696966171264648,
+      "eval_reserved_gib": 10.333984375
+    },
+    "single": {
+      "passed": true,
+      "batch_size": 8,
+      "valid_sequence_length": 256,
+      "warmup_steps": 2,
+      "measured_steps": 6,
+      "mean_step_seconds": 0.11836262034679142,
+      "examples_per_second": 67.58890582652485,
+      "tokens_per_second": 17302.75989159036,
+      "fp32_eval_step_seconds": 0.1417218159767799,
+      "trainable_parameters": 13899779,
+      "train_allocated_gib": 6.715831756591797,
+      "train_reserved_gib": 6.849609375,
+      "eval_allocated_gib": 5.196714401245117,
+      "eval_reserved_gib": 5.265625
+    },
+    "stacked_no_orth": {
+      "passed": true,
+      "batch_size": 8,
+      "valid_sequence_length": 256,
+      "warmup_steps": 2,
+      "measured_steps": 6,
+      "mean_step_seconds": 0.3371149413481665,
+      "examples_per_second": 23.73077849355166,
+      "tokens_per_second": 6075.079294349225,
+      "fp32_eval_step_seconds": 0.20739091600989923,
+      "trainable_parameters": 13899779,
+      "train_allocated_gib": 7.074695587158203,
+      "train_reserved_gib": 7.25,
+      "eval_allocated_gib": 5.455503940582275,
+      "eval_reserved_gib": 5.521484375
+    },
+    "stacked_orth": {
+      "passed": true,
+      "batch_size": 8,
+      "valid_sequence_length": 256,
+      "warmup_steps": 2,
+      "measured_steps": 6,
+      "mean_step_seconds": 0.34711424451476586,
+      "examples_per_second": 23.047167111171923,
+      "tokens_per_second": 5900.074780460012,
+      "fp32_eval_step_seconds": 0.20532793999882415,
+      "trainable_parameters": 13899779,
+      "train_allocated_gib": 7.099551200866699,
+      "train_reserved_gib": 7.275390625,
+      "eval_allocated_gib": 5.455503940582275,
+      "eval_reserved_gib": 5.533203125
+    }
+  },
+  "all_passed": true
+}

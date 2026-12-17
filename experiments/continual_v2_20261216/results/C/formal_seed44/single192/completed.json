@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "seed": 44,
+  "data_seed": 42,
+  "seconds": 2432.718360845989,
+  "final_accuracy": {
+    "mnli": 0.739,
+    "winogrande": 0.513,
+    "sst2": 0.9128440366972477,
+    "siqa": 0.695,
+    "qqp": 0.875,
+    "fever": 0.711
+  },
+  "final_average_accuracy": 0.7409740061162079,
+  "forgetting_acquired": 0.04628073394495413,
+  "forgetting_best": 0.04688073394495414,
+  "bwt": -0.04628073394495413
+}

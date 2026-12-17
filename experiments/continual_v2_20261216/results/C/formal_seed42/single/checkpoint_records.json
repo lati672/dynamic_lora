@@ -1,0 +1,50 @@
+[
+  {
+    "task": "mnli",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed42/single/single_lora/single_lora_after_mnli",
+    "bytes": 27960713,
+    "seconds_including_reload": 1.0250999770360067,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 5.602836608886719e-06
+  },
+  {
+    "task": "winogrande",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed42/single/single_lora/single_lora_after_winogrande",
+    "bytes": 27960719,
+    "seconds_including_reload": 1.0066583729931153,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.7881393432617188e-06
+  },
+  {
+    "task": "sst2",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed42/single/single_lora/single_lora_after_sst2",
+    "bytes": 27960713,
+    "seconds_including_reload": 1.1528949089697562,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 4.76837158203125e-06
+  },
+  {
+    "task": "siqa",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed42/single/single_lora/single_lora_after_siqa",
+    "bytes": 27960713,
+    "seconds_including_reload": 1.0578131570364349,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.33514404296875e-05
+  },
+  {
+    "task": "qqp",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed42/single/single_lora/single_lora_after_qqp",
+    "bytes": 27960712,
+    "seconds_including_reload": 1.0139318680157885,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 2.288818359375e-05
+  },
+  {
+    "task": "fever",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed42/single/single_lora/single_lora_after_fever",
+    "bytes": 27960714,
+    "seconds_including_reload": 1.1691922399913892,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 9.5367431640625e-06
+  }
+]

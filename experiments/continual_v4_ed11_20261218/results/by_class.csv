@@ -1,0 +1,7 @@
+order,label,n,before_pct,after_pct,lost,gained,net_loss,predicted_before,predicted_after,recovered_off,recovered_off_no_single
+O1,entailment,334,83.532934132,84.131736527,8,10,-2,328,346,1,1
+O1,neutral,329,79.635258359,73.556231003,30,10,20,340,308,9,5
+O1,contradiction,337,83.679525223,83.679525223,13,13,0,332,346,6,3
+O2,entailment,334,82.634730539,82.335329341,12,11,1,332,349,2,0
+O2,neutral,329,79.331306991,72.948328267,29,8,21,345,322,15,3
+O2,contradiction,337,81.008902077,79.821958457,20,16,4,323,329,5,1

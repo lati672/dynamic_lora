@@ -1,0 +1,13 @@
+{
+  "phase": "completed",
+  "utc": "2026-12-16T13:58:57Z",
+  "free_gib": 8.600658416748047,
+  "A": 73,
+  "B": 3,
+  "C": 9,
+  "branches_C": [
+    "single",
+    "stacked_no_orth",
+    "single192"
+  ]
+}

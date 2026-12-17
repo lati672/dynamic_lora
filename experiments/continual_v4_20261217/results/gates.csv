@@ -1,0 +1,17 @@
+order,site,dose,mnli_gain_pp,qqp_change_pp,mnli_nll,scale_same_dose,scale_best_in_budget,random_same_dose,random_best_in_budget,failed_checks
+O1,q_proj,0.25,-0.2,0.1,0.6649493382,0.0001209951,-0.0210398395,4.72275e-05,-0.023422395,mnli_gain|scale_best_in_budget|random_best_in_budget
+O1,q_proj,0.5,0.1,0.0,0.6566532491,0.0002085117,-0.0127437504,4.08249e-05,-0.0151263059,mnli_gain|scale_best_in_budget|random_best_in_budget
+O1,q_proj,0.75,0.3,-0.1,0.6493029172,0.000319534,-0.0053934184,-2.5922e-05,-0.007775974,mnli_gain|scale_best_in_budget|random_same_dose|random_best_in_budget
+O1,q_proj,1.0,0.6,-0.7,0.6428014717,0.0011080271,0.0011080271,-0.0012745284,-0.0012745284,mnli_gain|qqp_budget|random_same_dose|random_best_in_budget
+O1,v_proj,0.25,0.3,0.1,0.6650390894,0.0002749682,-0.021678556,0.0002177301,-0.0247832196,mnli_gain|scale_best_in_budget|random_best_in_budget
+O1,v_proj,0.5,0.7,0.1,0.6564422906,0.0005584206,-0.0130817572,0.0004204156,-0.0161864208,mnli_gain|scale_best_in_budget|random_best_in_budget
+O1,v_proj,0.75,0.9,-0.1,0.6483835722,0.0009466941,-0.0050230387,0.0006179158,-0.0081277023,mnli_gain|scale_best_in_budget|random_best_in_budget
+O1,v_proj,1.0,1.3,0.4,0.6407918909,0.0025686425,0.0025686425,-0.0005360211,-0.0005360211,random_same_dose|random_best_in_budget
+O2,q_proj,0.25,0.0,-0.3,0.6397809992,-0.0001365108,-0.0065363209,-0.0001423683,-0.0072417789,mnli_gain|scale_same_dose|scale_best_in_budget|random_same_dose|random_best_in_budget
+O2,q_proj,0.5,-0.1,-0.3,0.6373907147,-0.0002505356,-0.0041460363,-0.0002579484,-0.0048514943,mnli_gain|scale_same_dose|scale_best_in_budget|random_same_dose|random_best_in_budget
+O2,q_proj,0.75,0.6,-0.2,0.6353025309,-0.0003204007,-0.0020578525,-0.0003234877,-0.0027633105,mnli_gain|scale_same_dose|scale_best_in_budget|random_same_dose|random_best_in_budget
+O2,q_proj,1.0,0.5,-0.4,0.6334598463,-0.000215168,-0.000215168,-0.000920626,-0.000920626,mnli_gain|scale_same_dose|scale_best_in_budget|random_same_dose|random_best_in_budget
+O2,v_proj,0.25,0.2,0.2,0.6364169674,0.0001717406,-0.0143019971,0.0001958058,-0.0158085095,mnli_gain|scale_best_in_budget|random_best_in_budget
+O2,v_proj,0.5,0.8,0.3,0.630868099,0.0003170086,-0.0087531287,0.0003536151,-0.0102596411,mnli_gain|scale_best_in_budget|random_best_in_budget
+O2,v_proj,0.75,0.8,0.4,0.6257963772,0.0004758241,-0.0036814069,0.0004865103,-0.0051879194,mnli_gain|scale_best_in_budget|random_best_in_budget
+O2,v_proj,1.0,1.5,0.3,0.6211115298,0.0010034405,0.0010034405,-0.0005030719,-0.0005030719,random_same_dose|random_best_in_budget

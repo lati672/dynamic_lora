@@ -1,0 +1,50 @@
+[
+  {
+    "task": "mnli",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed44/single192/single_lora/single_lora_after_mnli",
+    "bytes": 166897035,
+    "seconds_including_reload": 1.7305248709744774,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.33514404296875e-05
+  },
+  {
+    "task": "qqp",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed44/single192/single_lora/single_lora_after_qqp",
+    "bytes": 166897034,
+    "seconds_including_reload": 1.7154039380257018,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 7.62939453125e-06
+  },
+  {
+    "task": "sst2",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed44/single192/single_lora/single_lora_after_sst2",
+    "bytes": 166897035,
+    "seconds_including_reload": 1.6724563629832119,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 2.2530555725097656e-05
+  },
+  {
+    "task": "siqa",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed44/single192/single_lora/single_lora_after_siqa",
+    "bytes": 166897035,
+    "seconds_including_reload": 1.711751445021946,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.58846378326416e-05
+  },
+  {
+    "task": "winogrande",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed44/single192/single_lora/single_lora_after_winogrande",
+    "bytes": 166897041,
+    "seconds_including_reload": 1.6572867799550295,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 9.834766387939453e-06
+  },
+  {
+    "task": "fever",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/B/formal_seed44/single192/single_lora/single_lora_after_fever",
+    "bytes": 166897036,
+    "seconds_including_reload": 1.617584616993554,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.2874603271484375e-05
+  }
+]

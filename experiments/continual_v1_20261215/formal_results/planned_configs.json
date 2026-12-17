@@ -1,0 +1,178 @@
+{
+  "full": {
+    "model_name": "/workspace/.hf_home/hub/models--Kt672--Dolma_pretain/snapshots/af6a6dca516345fb14a83f1bea1694a5d0dc930d",
+    "output_dir": "/workspace/dynamic_lora/outputs/continual_v1_20261215/formal_seed42/full",
+    "train_samples_per_task": 8000,
+    "eval_samples_per_task": 1000,
+    "task_sequence": [
+      "mnli",
+      "qqp",
+      "sst2",
+      "siqa",
+      "winogrande",
+      "fever"
+    ],
+    "methods": [
+      "full"
+    ],
+    "adapter_eval_mode": "all",
+    "rank": 32,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "orthogonal_penalty_weight": 0.0,
+    "orthogonal_penalty_type": "effective_update",
+    "orthogonal_schedule": "linear",
+    "orthogonal_delay_epochs": 1,
+    "target_modules": [
+      "q_proj",
+      "v_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "epochs": 2,
+    "batch_size": 8,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "max_length": 256,
+    "seed": 42,
+    "num_workers": 0,
+    "save_checkpoints": true,
+    "data_seed": 42,
+    "evaluation_dtype": "float32",
+    "training_encoder_dtype": "bfloat16",
+    "attention_backend": "math_sdpa"
+  },
+  "single": {
+    "model_name": "/workspace/.hf_home/hub/models--Kt672--Dolma_pretain/snapshots/af6a6dca516345fb14a83f1bea1694a5d0dc930d",
+    "output_dir": "/workspace/dynamic_lora/outputs/continual_v1_20261215/formal_seed42/single",
+    "train_samples_per_task": 8000,
+    "eval_samples_per_task": 1000,
+    "task_sequence": [
+      "mnli",
+      "qqp",
+      "sst2",
+      "siqa",
+      "winogrande",
+      "fever"
+    ],
+    "methods": [
+      "single_lora"
+    ],
+    "adapter_eval_mode": "all",
+    "rank": 32,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "orthogonal_penalty_weight": 0.0,
+    "orthogonal_penalty_type": "effective_update",
+    "orthogonal_schedule": "linear",
+    "orthogonal_delay_epochs": 1,
+    "target_modules": [
+      "q_proj",
+      "v_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "epochs": 4,
+    "batch_size": 8,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "max_length": 256,
+    "seed": 42,
+    "num_workers": 0,
+    "save_checkpoints": true,
+    "data_seed": 42,
+    "evaluation_dtype": "float32",
+    "training_encoder_dtype": "bfloat16",
+    "attention_backend": "math_sdpa"
+  },
+  "stacked_no_orth": {
+    "model_name": "/workspace/.hf_home/hub/models--Kt672--Dolma_pretain/snapshots/af6a6dca516345fb14a83f1bea1694a5d0dc930d",
+    "output_dir": "/workspace/dynamic_lora/outputs/continual_v1_20261215/formal_seed42/stacked_no_orth",
+    "train_samples_per_task": 8000,
+    "eval_samples_per_task": 1000,
+    "task_sequence": [
+      "mnli",
+      "qqp",
+      "sst2",
+      "siqa",
+      "winogrande",
+      "fever"
+    ],
+    "methods": [
+      "stacked_lora"
+    ],
+    "adapter_eval_mode": "all",
+    "rank": 32,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "orthogonal_penalty_weight": 0.0,
+    "orthogonal_penalty_type": "effective_update",
+    "orthogonal_schedule": "linear",
+    "orthogonal_delay_epochs": 1,
+    "target_modules": [
+      "q_proj",
+      "v_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "epochs": 4,
+    "batch_size": 8,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "max_length": 256,
+    "seed": 42,
+    "num_workers": 0,
+    "save_checkpoints": true,
+    "data_seed": 42,
+    "evaluation_dtype": "float32",
+    "training_encoder_dtype": "bfloat16",
+    "attention_backend": "math_sdpa"
+  },
+  "stacked_orth": {
+    "model_name": "/workspace/.hf_home/hub/models--Kt672--Dolma_pretain/snapshots/af6a6dca516345fb14a83f1bea1694a5d0dc930d",
+    "output_dir": "/workspace/dynamic_lora/outputs/continual_v1_20261215/formal_seed42/stacked_orth",
+    "train_samples_per_task": 8000,
+    "eval_samples_per_task": 1000,
+    "task_sequence": [
+      "mnli",
+      "qqp",
+      "sst2",
+      "siqa",
+      "winogrande",
+      "fever"
+    ],
+    "methods": [
+      "stacked_lora"
+    ],
+    "adapter_eval_mode": "all",
+    "rank": 32,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "orthogonal_penalty_weight": 0.03,
+    "orthogonal_penalty_type": "effective_update",
+    "orthogonal_schedule": "linear",
+    "orthogonal_delay_epochs": 1,
+    "target_modules": [
+      "q_proj",
+      "v_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "epochs": 4,
+    "batch_size": 8,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "max_length": 256,
+    "seed": 42,
+    "num_workers": 0,
+    "save_checkpoints": true,
+    "data_seed": 42,
+    "evaluation_dtype": "float32",
+    "training_encoder_dtype": "bfloat16",
+    "attention_backend": "math_sdpa"
+  }
+}

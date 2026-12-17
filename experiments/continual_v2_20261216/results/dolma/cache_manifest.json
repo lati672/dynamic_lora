@@ -1,0 +1,40 @@
+{
+  "config": {
+    "dataset": "allenai/dolma",
+    "config": "v1_6-sample",
+    "revision": "7f48140530a023e9ea4c5cfb141160922727d4d3",
+    "urls_sha256": "6fe8c40d51e5bebc9303453d7f533b232d69f7ae122123621a82621b1cd779b7",
+    "tokenizer": {
+      "tokenizer_config.json": "58d954db45152000b3596db19f22648213abd8a65893610380e527b7c87802b6",
+      "tokenizer.json": "bdf7c77837ade4179ceb6a19c660b24a411975b1724c182f5e14109f14b011a9"
+    },
+    "model_revision": "af6a6dca516345fb14a83f1bea1694a5d0dc930d",
+    "seed": 42,
+    "buffer": 10000,
+    "skip": 20000,
+    "max_length": 1024,
+    "versions": {
+      "datasets": "5.2.0",
+      "transformers": "5.27.1",
+      "torch": "2.15.0",
+      "huggingface_hub": "2.7.0",
+      "tokenizers": "0.23.3"
+    },
+    "cache_builder": "9712b9c2da097eccc940c7c448f238b3de2b61cd51a4d7418f7ac0468d7092ff"
+  },
+  "label": "fixed Dolma probe; original document identities unverified",
+  "training_tokens": 7916148,
+  "recorded_tokens": 7826740,
+  "token_count_matches": false,
+  "skipped": {},
+  "sources": {
+    "common-crawl": 655,
+    "reddit": 142,
+    "c4": 202,
+    "gutenberg": 1
+  },
+  "documents": 1000,
+  "N": 373754,
+  "tokens_sha256": "379c69689fd9a77c4cb18bb74fce9ccde4a37ed0e3dd75918f22af4b2361a072",
+  "excluded_sha256": "73211ae119826ff8d95a820e9bb2e40c2f3ef6db996ea37f5664e074470629a4"
+}

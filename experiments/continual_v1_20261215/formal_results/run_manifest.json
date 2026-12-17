@@ -1,0 +1,34 @@
+{
+  "data_manifest_sha256": "ec8f2c32e77261e009527ef8c2e166b1a158c0726de38b03fef73cb4d49a6c10",
+  "source_lock": {
+    "model": {
+      "repo": "Kt672/Dolma_pretain",
+      "revision": "af6a6dca516345fb14a83f1bea1694a5d0dc930d",
+      "local_path": "/workspace/.hf_home/hub/models--Kt672--Dolma_pretain/snapshots/af6a6dca516345fb14a83f1bea1694a5d0dc930d"
+    },
+    "datasets": {
+      "nyu-mll/glue": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "allenai/social_i_qa": "537a2ec8ec565adc0b70b70752893e59e024df26",
+      "allenai/winogrande": "546d5aa0e42fc0fa9ad2c13260322ec969e083ee",
+      "fever/fever": "5f577157472532aa1d9924d2df63aac44f70cf2b"
+    }
+  },
+  "seed": 42,
+  "git_commit": "0010e224a1d6e5207a8af495aa72fcd1fa4490ee",
+  "code_sha256": {
+    "experiments/continual_v1_20261215/formal.py": "ef22076cc5a205ee6dddd9035db66f4eab68ebf240e2d35871a7d7eb5dfc6406",
+    "run_intruder_experiment.py": "4a51b6a4041bd71def28f05bf37da866e262231d31ef72c4760c7ca2923c7af8",
+    "intruder_experiment/modeling.py": "3a636c944f12e349f122b3d2e291a7745790aa61ba6e811c2231cb9880c2ee2b"
+  },
+  "branches": [
+    "full",
+    "single",
+    "stacked_no_orth",
+    "stacked_orth"
+  ],
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "preflight_sha256": "3698f0938fb6a8dc7dcd5269acc4b26cf4914facd3f9860eab3cabf24cab9115",
+  "integration_sha256": "b432c43bf0f3926799b3acdaa50939600fa2a42c3e272370abdcea0354f36c5d"
+}

@@ -155,17 +155,26 @@ def train_stage(model, task, dataset, tokenizer, args, device, seed, adapter=Non
 
 @torch.no_grad()
 def evaluate(model, task, dataset, tokenizer, args, device) -> tuple[float, float]:
-    model.eval()
-    correct = count = 0
-    loss_sum = 0.0
-    for batch in make_loader(dataset, tokenizer, args, False, args.seed):
-        labels = batch.pop("labels").to(device)
-        inputs = {key: value.to(device) for key, value in batch.items()}
-        logits = model(task, **inputs)
-        loss_sum += F.cross_entropy(logits, labels, reduction="sum").item()
-        correct += (logits.argmax(-1) == labels).sum().item()
-        count += labels.numel()
-    return correct / count, loss_sum / count
+    # Saved formal configs carry this field, including when used by the
+    # standalone checkpoint reevaluator. Historical configs retain their dtype.
+    dtypes = [(p, p.dtype) for p in model.parameters()] if getattr(args, "evaluation_dtype", None) == "float32" else []
+    try:
+        if dtypes:
+            model.float()
+        model.eval()
+        correct = count = 0
+        loss_sum = 0.0
+        for batch in make_loader(dataset, tokenizer, args, False, args.seed):
+            labels = batch.pop("labels").to(device)
+            inputs = {key: value.to(device) for key, value in batch.items()}
+            logits = model(task, **inputs)
+            loss_sum += F.cross_entropy(logits, labels, reduction="sum").item()
+            correct += (logits.argmax(-1) == labels).sum().item()
+            count += labels.numel()
+        return correct / count, loss_sum / count
+    finally:
+        for parameter, dtype in dtypes:
+            parameter.data = parameter.data.to(dtype=dtype)
 
 
 def write_results(path: Path, rows: list[dict]) -> None:

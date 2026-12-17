@@ -1,0 +1,21 @@
+{
+  "parent": "/workspace/dynamic_lora/outputs/continual_v3_20261217",
+  "prefix": 43,
+  "previous_seconds": 3079.0,
+  "input_pins": {
+    "/workspace/dynamic_lora/outputs/continual_v3_20261217/inputs.json": "2b3c5b0e8bcc5dfe58154ce58c53ca5ae6522d9d2a61db56e242e68e9daab065",
+    "/workspace/dynamic_lora/outputs/continual_v3_20261217/plan.json": "d94c4d25831f15a100e4bae907d9a9b2dca1290e7e0c1cde79e66255c5b2d8d9",
+    "/workspace/dynamic_lora/outputs/continual_v3_20261217/progress.json": "ea3c9ae9f6c5ee1111135a4c10dbb1864cf2ae7ecd8ff885cd339e9cb427df5f",
+    "/workspace/dynamic_lora/outputs/diagnose_mnli_20261217/isolation.json": "903f86fbbd2ee40fc322509be42f4e0090d02662d50e37ecad24f4809600a170",
+    "/workspace/dynamic_lora/outputs/diagnose_mnli_20261217/crosscheck.npz": "5136f46faa366ed80cfb30f53d16db9b4b7cdc9333bd90824ee065289032f689"
+  },
+  "resume_code": "1d75d25c4deb683dc1846f70392538eca458e8ee953989bee597d3d4dc7fdf7e",
+  "allowed_cell": [
+    "O1",
+    "stacked_no_orth",
+    43,
+    3,
+    "mnli"
+  ],
+  "job_count": 946
+}

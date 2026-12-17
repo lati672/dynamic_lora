@@ -1,0 +1,92 @@
+{
+  "branches": {
+    "full": {
+      "passed": true,
+      "stages": 6,
+      "eval_cells": 21,
+      "reload_probe_examples": 96,
+      "reload_max_logit_difference": 3.2186508178710938e-06,
+      "seconds": 25.36506185500184,
+      "peak_allocated_gpu_gib": 11.509727954864502,
+      "last_stage_trainable_parameters": 1235820547,
+      "last_stage_total_parameters": 1235845135,
+      "checkpoint": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke/full/full_finetune/full_after_fever"
+    },
+    "single": {
+      "passed": true,
+      "stages": 6,
+      "eval_cells": 21,
+      "reload_probe_examples": 96,
+      "reload_max_logit_difference": 4.4405460357666016e-06,
+      "seconds": 22.155496913008392,
+      "peak_allocated_gpu_gib": 2.7446389198303223,
+      "last_stage_trainable_parameters": 13899779,
+      "last_stage_total_parameters": 1249738767,
+      "checkpoint": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke/single/single_lora/single_lora_after_fever"
+    },
+    "stacked_no_orth": {
+      "passed": true,
+      "stages": 6,
+      "eval_cells": 21,
+      "reload_probe_examples": 96,
+      "reload_max_logit_difference": 4.291534423828125e-06,
+      "seconds": 41.183858905977104,
+      "peak_allocated_gpu_gib": 3.4468841552734375,
+      "last_stage_trainable_parameters": 13899779,
+      "last_stage_total_parameters": 1319206927,
+      "checkpoint": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke/stacked_no_orth/stacked_lora/stacked_lora_after_fever"
+    },
+    "stacked_orth": {
+      "passed": true,
+      "stages": 6,
+      "eval_cells": 21,
+      "reload_probe_examples": 96,
+      "reload_max_logit_difference": 5.0067901611328125e-06,
+      "seconds": 41.611963676987216,
+      "peak_allocated_gpu_gib": 3.4468841552734375,
+      "last_stage_trainable_parameters": 13899779,
+      "last_stage_total_parameters": 1319206927,
+      "checkpoint": "/workspace/dynamic_lora/outputs/continual_v1_20261215/smoke/stacked_orth/stacked_lora/stacked_lora_after_fever"
+    }
+  },
+  "data": {
+    "mnli": {
+      "train": 8000,
+      "eval": 1000,
+      "train_eval_text_overlap": 0
+    },
+    "qqp": {
+      "train": 8000,
+      "eval": 1000,
+      "train_eval_text_overlap": 0
+    },
+    "sst2": {
+      "train": 8000,
+      "eval": 872,
+      "train_eval_text_overlap": 0
+    },
+    "siqa": {
+      "train": 8000,
+      "eval": 1000,
+      "train_eval_text_overlap": 0
+    },
+    "winogrande": {
+      "train": 8000,
+      "eval": 1000,
+      "train_eval_text_overlap": 0
+    },
+    "fever": {
+      "train": 8000,
+      "eval": 1000,
+      "train_eval_text_overlap": 0
+    }
+  },
+  "stacked_config_differences": [
+    "output_dir",
+    "orthogonal_penalty_weight"
+  ],
+  "training_encoder_dtype": "bfloat16",
+  "evaluation_dtype": "float32",
+  "attention": "math SDPA; TF32 disabled",
+  "formal_training_started": false
+}

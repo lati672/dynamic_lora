@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-17T03:06:28Z",
+  "cell": [
+    "O1",
+    "stacked_no_orth",
+    43,
+    3,
+    "mnli"
+  ],
+  "original": {
+    "after_task": "siqa",
+    "eval_task": "mnli",
+    "examples": 1000,
+    "accuracy": 0.794,
+    "loss": 0.5825019068717957,
+    "dtype": "float32",
+    "seconds": 7.206729179015383,
+    "peak_allocated_gib": 5.507284164428711,
+    "peak_reserved_gib": 5.837890625,
+    "active_adapters": [
+      "mnli",
+      "qqp",
+      "sst2",
+      "siqa"
+    ]
+  },
+  "reloaded": {
+    "n": 1000,
+    "nll": 0.5825018852140481,
+    "delta_nll": 0.0,
+    "kl": 0.0,
+    "accuracy_pct": 79.5,
+    "delta_pp": 0.0,
+    "lost": 0,
+    "gained": 0,
+    "changed": 0
+  },
+  "identical_logits": true,
+  "source_index": 5900,
+  "evidence_sha": "5136f46faa366ed80cfb30f53d16db9b4b7cdc9333bd90824ee065289032f689"
+}

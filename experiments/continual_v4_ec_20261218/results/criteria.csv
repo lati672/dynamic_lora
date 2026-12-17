@@ -1,0 +1,13 @@
+seed,order,keep_pct,mnli_pp,qqp_pp,mnli_nll_change,qqp_nll_change,mnli_target,qqp_within_cost,both_acc,qqp_nll_up
+42,O1,0,1.5,0.4,-0.034839254,-0.034213499,True,True,True,False
+42,O1,10,1.3,0.4,-0.031737889,-0.032098172,True,True,True,False
+42,O2,0,1.4,0.4,-0.022910473,0.003423983,True,True,True,True
+42,O2,10,1.6,0.2,-0.020983083,0.002511138,True,True,True,True
+43,O1,0,0.5,-1.1,-0.02401432,-0.027444577,False,False,False,False
+43,O1,10,0.2,-0.9,-0.022091471,-0.025097787,False,False,False,False
+43,O2,0,1.7,-1.5,-0.019878187,-0.015987728,True,False,False,False
+43,O2,10,1.8,-1.5,-0.018222208,-0.014820832,True,False,False,False
+44,O1,0,0.6,-1.5,-0.023913022,-0.02505594,False,False,False,False
+44,O1,10,0.7,-1.3,-0.021851492,-0.023164315,False,False,False,False
+44,O2,0,1.8,0.7,-0.023929806,-0.006595428,True,True,True,False
+44,O2,10,1.5,0.7,-0.022257756,-0.006998558,True,True,True,False

@@ -1,0 +1,50 @@
+[
+  {
+    "task": "mnli",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/stacked_no_orth/stacked_lora/stacked_lora_after_mnli",
+    "bytes": 27960488,
+    "seconds_including_reload": 0.9958234000368975,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 8.27014446258545e-06
+  },
+  {
+    "task": "winogrande",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/stacked_no_orth/stacked_lora/stacked_lora_after_winogrande",
+    "bytes": 55793280,
+    "seconds_including_reload": 1.2016332389903255,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 2.3543834686279297e-06
+  },
+  {
+    "task": "sst2",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/stacked_no_orth/stacked_lora/stacked_lora_after_sst2",
+    "bytes": 83625286,
+    "seconds_including_reload": 1.528241210966371,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.1444091796875e-05
+  },
+  {
+    "task": "siqa",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/stacked_no_orth/stacked_lora/stacked_lora_after_siqa",
+    "bytes": 111457298,
+    "seconds_including_reload": 1.6380762470071204,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 7.748603820800781e-06
+  },
+  {
+    "task": "qqp",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/stacked_no_orth/stacked_lora/stacked_lora_after_qqp",
+    "bytes": 139289244,
+    "seconds_including_reload": 1.7792835319996811,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.6927719116210938e-05
+  },
+  {
+    "task": "fever",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed44/stacked_no_orth/stacked_lora/stacked_lora_after_fever",
+    "bytes": 167121387,
+    "seconds_including_reload": 1.9823638309608214,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 6.8247318267822266e-06
+  }
+]

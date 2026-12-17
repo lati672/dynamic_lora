@@ -1,0 +1,50 @@
+[
+  {
+    "task": "mnli",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed43/single/single_lora/single_lora_after_mnli",
+    "bytes": 27960713,
+    "seconds_including_reload": 1.0405253510107286,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 5.245208740234375e-06
+  },
+  {
+    "task": "winogrande",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed43/single/single_lora/single_lora_after_winogrande",
+    "bytes": 27960719,
+    "seconds_including_reload": 0.9806772689917125,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.3113021850585938e-06
+  },
+  {
+    "task": "sst2",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed43/single/single_lora/single_lora_after_sst2",
+    "bytes": 27960713,
+    "seconds_including_reload": 1.0231428609695286,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 5.0067901611328125e-06
+  },
+  {
+    "task": "siqa",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed43/single/single_lora/single_lora_after_siqa",
+    "bytes": 27960713,
+    "seconds_including_reload": 1.0094187789945863,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.3947486877441406e-05
+  },
+  {
+    "task": "qqp",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed43/single/single_lora/single_lora_after_qqp",
+    "bytes": 27960712,
+    "seconds_including_reload": 1.0134789570001885,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 2.1457672119140625e-05
+  },
+  {
+    "task": "fever",
+    "checkpoint": "/workspace/dynamic_lora/outputs/continual_v2_20261216/C/formal_seed43/single/single_lora/single_lora_after_fever",
+    "bytes": 27960714,
+    "seconds_including_reload": 1.005532490031328,
+    "reload_predictions_exact": true,
+    "reload_max_logit_difference": 1.0371208190917969e-05
+  }
+]

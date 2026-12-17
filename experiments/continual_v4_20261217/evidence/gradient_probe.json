@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "utc": "2026-12-17T11:45:59Z",
+  "code": "6575ee03e710689f1f0855abd88fea25ea6ed1da9b734ef90c0dbf1a160c16cd",
+  "ce": 0.18537788093090057,
+  "arms": {
+    "E0": {
+      "raw": 0.0,
+      "weighted": 0.0,
+      "gradient_ratio": 0.0,
+      "cosine": null
+    },
+    "E1": {
+      "raw": 5.379074082156876e-06,
+      "weighted": 1.6137222246470627e-07,
+      "gradient_ratio": 1.1789496738856542e-06,
+      "cosine": 0.0019418452866375446
+    },
+    "E2": {
+      "raw": 0.012880558148026466,
+      "weighted": 0.000386416744440794,
+      "gradient_ratio": 3.726473732967861e-05,
+      "cosine": -0.0012451907387003303
+    },
+    "E3": {
+      "raw": 0.013733559288084507,
+      "weighted": 0.0004120067786425352,
+      "gradient_ratio": 3.845069295493886e-05,
+      "cosine": -0.011820601299405098
+    },
+    "E4": {
+      "raw": 0.012718945741653442,
+      "weighted": 0.00038156837224960326,
+      "gradient_ratio": 3.7035639252280816e-05,
+      "cosine": -0.0003278677468188107
+    }
+  },
+  "calibration_coverage": {
+    "E2": 0.03162126941450598,
+    "E3": 0.8918861326961047,
+    "E4": 0.012770109099361807
+  },
+  "optimizer_steps": 0,
+  "layers_projections": 64,
+  "mnli_train": 256,
+  "qqp_train": 8,
+  "activation": "mean valid token per example, uncentered",
+  "unique_final_token_ids": 1,
+  "peak_gib": 5.279666900634766
+}
